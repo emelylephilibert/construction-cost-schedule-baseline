@@ -1,0 +1,41 @@
+code,level,name,parent,area,element_type,control_account,includes,excludes,main_cost_types
+0,0,Elevated Station and Guideway Package,,Package,Summary,No,,,
+1,1,Design and project management,0,Design and project management,Summary,No,,,
+1.1,2,Design completion,1,Design and project management,Work package,Yes,"Development of the 30% reference design to construction drawings for guideway, station, utilities and roads; design reviews; as-built drawings","Owner's reference design; systems design (track, power, signaling)",ENG
+1.2,2,Project management,1,Design and project management,Work package,Yes,"Site management team, project controls (cost and schedule), quality management, health and safety, document control",Head office overhead (markup line),"LAB, OTH"
+2,1,Utilities relocation,0,Utilities relocation,Summary,No,,,
+2.1,2,Water mains and sewers,2,Utilities relocation,Work package,Yes,"Relocation of water mains and sewers clear of pile locations, temporary bypasses, connections",Utility owner's own works outside the corridor,"SUB, MAT"
+2.2,2,Gas,2,Utilities relocation,Work package,Yes,Relocation of gas lines clear of pile locations,Work by the gas utility outside the corridor,SUB
+2.3,2,Electrical and telecommunications,2,Utilities relocation,Work package,Yes,Relocation of underground electrical and telecom cables and ducts,Traction power (systems contract),"SUB, MAT"
+3,1,Guideway,0,Guideway,Summary,No,,,
+3.1,2,Segment A (spans S01 to S10),3,Guideway,Summary,No,,,
+3.1.1,3,Foundations,3.1,Guideway,Work package,Yes,"Piles and pile caps for piers P01 to P10, excavation, rebar, concrete",Columns (3.1.2),"LAB, MAT, EQP, SUB, TMP"
+3.1.2,3,Substructure,3.1,Guideway,Work package,Yes,"Columns and pier caps for piers P01 to P10, formwork, rebar, concrete",Pile caps (3.1.1); bearings (3.1.3),"LAB, MAT, EQP, TMP"
+3.1.3,3,Superstructure,3.1,Guideway,Work package,Yes,"Precast girders, bearings, deck slab, barriers and drainage for spans S01 to S10; girder erection",Track and fastenings (systems contract),"LAB, MAT, EQP, SUB, TMP"
+3.2,2,Segment B (spans S11 to S20),3,Guideway,Summary,No,,,
+3.2.1,3,Foundations,3.2,Guideway,Work package,Yes,"Piles and pile caps for piers P11 to P20, excavation, rebar, concrete",Columns (3.2.2),"LAB, MAT, EQP, SUB, TMP"
+3.2.2,3,Substructure,3.2,Guideway,Work package,Yes,"Columns and pier caps for piers P11 to P20, formwork, rebar, concrete",Pile caps (3.2.1); bearings (3.2.3),"LAB, MAT, EQP, TMP"
+3.2.3,3,Superstructure,3.2,Guideway,Work package,Yes,"Precast girders, bearings, deck slab, barriers and drainage for spans S11 to S20; girder erection",Track and fastenings (systems contract),"LAB, MAT, EQP, SUB, TMP"
+3.3,2,Segment C (spans S21 to S30),3,Guideway,Summary,No,,,
+3.3.1,3,Foundations,3.3,Guideway,Work package,Yes,"Piles and pile caps for piers P21 to P31, excavation, rebar, concrete",Columns (3.3.2),"LAB, MAT, EQP, SUB, TMP"
+3.3.2,3,Substructure,3.3,Guideway,Work package,Yes,"Columns and pier caps for piers P21 to P31, formwork, rebar, concrete",Pile caps (3.3.1); bearings (3.3.3),"LAB, MAT, EQP, TMP"
+3.3.3,3,Superstructure,3.3,Guideway,Work package,Yes,"Precast girders, bearings, deck slab, barriers and drainage for spans S21 to S30; girder erection",Track and fastenings (systems contract),"LAB, MAT, EQP, SUB, TMP"
+4,1,Station,0,Station,Summary,No,,,
+4.1,2,Foundations,4,Station,Work package,Yes,Piles and pile caps for the station structure,Guideway foundations,"LAB, MAT, EQP, SUB, TMP"
+4.2,2,Structure,4,Station,Work package,Yes,"Columns, beams and floors supporting the platforms and concourse",Roof and canopy (4.3.3),"LAB, MAT, EQP, TMP"
+4.3,2,Architecture,4,Station,Summary,No,,,
+4.3.1,3,Platforms,4.3,Station,Work package,Yes,"Platform slabs, edge protection, tactile strips, platform furniture",Track (systems contract),"LAB, MAT, SUB"
+4.3.2,3,Concourse,4.3,Station,Work package,Yes,"Concourse floor build-up, fare line enclosures, rooms for staff and equipment",Fare gates and ticket machines supplied by the owner,"LAB, MAT, SUB"
+4.3.3,3,Envelope,4.3,Station,Work package,Yes,"Roof, platform canopy, walls and glazing",Interior finishes (4.3.4),"SUB, MAT"
+4.3.4,3,Finishes,4.3,Station,Work package,Yes,"Floors, ceilings, wall finishes, signage and furniture",Platform furniture (4.3.1),"SUB, MAT"
+4.4,2,Systems,4,Station,Summary,No,,,
+4.4.1,3,Vertical circulation,4.4,Station,Work package,Yes,"Stairs, escalators and elevators",Structural openings (4.2),"SUB, MAT"
+4.4.2,3,Mechanical and electrical,4.4,Station,Work package,Yes,"Lighting, ventilation, fire protection, station power distribution, security systems",Traction power and signaling (systems contract),SUB
+5,1,Roads and urban restoration,0,Roads and urban restoration,Summary,No,,,
+5.1,2,Roadway and sidewalks,5,Roads and urban restoration,Work package,Yes,Reinstatement of roadway and sidewalks under and along the guideway,Temporary traffic diversions (6.3),"SUB, MAT, EQP"
+5.2,2,Street lighting and landscaping,5,Roads and urban restoration,Work package,Yes,"Street lighting, planting and street furniture",Station lighting (4.4.2),"SUB, MAT"
+6,1,Site indirects,0,Site indirects,Summary,No,,,
+6.1,2,Site facilities,6,Site indirects,Work package,Yes,"Site offices, welfare facilities, temporary utilities, site security",Project management staff (1.2),"OTH, TMP"
+6.2,2,Cranes and shared equipment,6,Site indirects,Work package,Yes,Cranes and equipment shared between work areas,Equipment dedicated to one work package (charged there),EQP
+6.3,2,Traffic management,6,Site indirects,Work package,Yes,"Traffic control plans, temporary diversions, flaggers, signage and barriers along the corridor",Permanent road works (5.1),"SUB, TMP, LAB"
+6.4,2,"Insurance, bonds and permits",6,Site indirects,Work package,Yes,"Construction insurance, performance and payment bonds, permits and statutory fees",Head office overhead (markup line),OTH

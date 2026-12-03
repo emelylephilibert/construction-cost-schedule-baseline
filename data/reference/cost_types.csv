@@ -1,0 +1,8 @@
+code,name,covers,escalation_basis,actuals_source
+LAB,Labour,The contractor's own workers,Construction wage rates,Timesheets
+MAT,Permanent materials,"Materials that stay in the finished work: concrete, rebar, precast girders, steel",Material price index,Purchase orders and supplier invoices
+EQP,Construction equipment,"Piling rigs, cranes, trucks, owned or rented",Fuel and equipment component,Equipment logs and rental invoices
+SUB,Subcontracts,"Work let to other companies: piling, station mechanical and electrical, utilities relocation",Mostly fixed once signed,Subcontract progress claims
+TMP,Temporary works,"Used during construction and then removed: formwork, shoring, temporary traffic barriers",Material price index,Purchase orders and invoices
+ENG,Engineering and design,Completion of the design from the 30% reference design,Professional services rates,Consultant invoices
+OTH,Other,"Insurance, bonds, permits and statutory fees",Mostly fixed,Policies and invoices
