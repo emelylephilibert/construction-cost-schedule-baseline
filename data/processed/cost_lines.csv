@@ -1,0 +1,244 @@
+wbs_code,cost_type,cost_code,item,cost,layer
+3.1.1,LAB,3.1.1-LAB,Pile cap concrete,34933.536,Direct cost
+3.1.1,LAB,3.1.1-LAB,Pile cap rebar,78158.40000000001,Direct cost
+3.1.1,LAB,3.1.1-LAB,Pile cap formwork,26589.888,Direct cost
+3.1.2,LAB,3.1.2-LAB,Column concrete,54782.136,Direct cost
+3.1.2,LAB,3.1.2-LAB,Column rebar,114975.12000000001,Direct cost
+3.1.2,LAB,3.1.2-LAB,Column formwork,70352.412,Direct cost
+3.1.2,LAB,3.1.2-LAB,Pier cap concrete,34933.536,Direct cost
+3.1.2,LAB,3.1.2-LAB,Pier cap rebar,81449.28,Direct cost
+3.1.2,LAB,3.1.2-LAB,Pier cap formwork,62781.68,Direct cost
+3.1.3,LAB,3.1.3-LAB,"Precast girders, 35 m",133005.6,Direct cost
+3.1.3,LAB,3.1.3-LAB,Deck concrete,33963.159999999996,Direct cost
+3.1.3,LAB,3.1.3-LAB,Deck rebar,142536.24,Direct cost
+3.1.3,LAB,3.1.3-LAB,Deck formwork,129256.4,Direct cost
+3.2.1,LAB,3.2.1-LAB,Pile cap concrete,48915.772,Direct cost
+3.2.1,LAB,3.2.1-LAB,Pile cap rebar,109504.03199999999,Direct cost
+3.2.1,LAB,3.2.1-LAB,Pile cap formwork,31898.632999999998,Direct cost
+3.2.2,LAB,3.2.2-LAB,Column concrete,49312.744,Direct cost
+3.2.2,LAB,3.2.2-LAB,Column rebar,103457.04000000001,Direct cost
+3.2.2,LAB,3.2.2-LAB,Column formwork,63335.63599999999,Direct cost
+3.2.2,LAB,3.2.2-LAB,Pier cap concrete,34933.536,Direct cost
+3.2.2,LAB,3.2.2-LAB,Pier cap rebar,81449.28,Direct cost
+3.2.2,LAB,3.2.2-LAB,Pier cap formwork,62781.68,Direct cost
+3.2.3,LAB,3.2.3-LAB,"Precast girders, 35 m",133005.6,Direct cost
+3.2.3,LAB,3.2.3-LAB,Deck concrete,33963.159999999996,Direct cost
+3.2.3,LAB,3.2.3-LAB,Deck rebar,142536.24,Direct cost
+3.2.3,LAB,3.2.3-LAB,Deck formwork,129256.4,Direct cost
+3.3.1,LAB,3.3.1-LAB,Pile cap concrete,43666.92,Direct cost
+3.3.1,LAB,3.3.1-LAB,Pile cap rebar,97739.136,Direct cost
+3.3.1,LAB,3.3.1-LAB,Pile cap formwork,31252.351000000002,Direct cost
+3.3.2,LAB,3.3.2-LAB,Column concrete,46092.86,Direct cost
+3.3.2,LAB,3.3.2-LAB,Column rebar,96669.6,Direct cost
+3.3.2,LAB,3.3.2-LAB,Column formwork,59180.96599999999,Direct cost
+3.3.2,LAB,3.3.2-LAB,Pier cap concrete,38418.068,Direct cost
+3.3.2,LAB,3.3.2-LAB,Pier cap rebar,89594.20800000001,Direct cost
+3.3.2,LAB,3.3.2-LAB,Pier cap formwork,69059.848,Direct cost
+3.3.3,LAB,3.3.3-LAB,"Precast girders, 35 m",133005.6,Direct cost
+3.3.3,LAB,3.3.3-LAB,Deck concrete,33963.159999999996,Direct cost
+3.3.3,LAB,3.3.3-LAB,Deck rebar,142536.24,Direct cost
+3.3.3,LAB,3.3.3-LAB,Deck formwork,129256.4,Direct cost
+4.1,LAB,4.1-LAB,Pile cap concrete,41902.6,Direct cost
+4.1,LAB,4.1-LAB,Pile cap rebar,93790.08,Direct cost
+4.1,LAB,4.1-LAB,Pile cap formwork,31898.632999999998,Direct cost
+4.2,LAB,4.2-LAB,Structure concrete,93156.09599999999,Direct cost
+4.2,LAB,4.2-LAB,Structure rebar,254837.52000000002,Direct cost
+4.2,LAB,4.2-LAB,Structure formwork,221582.4,Direct cost
+3.1.1,LAB,3.1.1-LAB,Excavation in soil,31413.951999999997,Direct cost
+3.2.1,LAB,3.2.1-LAB,Excavation in soil,40846.674,Direct cost
+3.3.1,LAB,3.3.1-LAB,Excavation in soil,12953.987000000001,Direct cost
+3.3.1,LAB,3.3.1-LAB,Excavation in rock,62827.903999999995,Direct cost
+4.1,LAB,4.1-LAB,Excavation in rock,94241.856,Direct cost
+3.1.1,LAB,3.1.1-LAB,Backfill,12847.282000000001,Direct cost
+3.2.1,LAB,3.2.1-LAB,Backfill,15450.884000000002,Direct cost
+3.3.1,LAB,3.3.1-LAB,Backfill,15109.428,Direct cost
+4.1,LAB,4.1-LAB,Backfill,15408.202000000001,Direct cost
+3.1.2,LAB,3.1.2-LAB,"Crane support, substructure",30895.999999999996,Direct cost
+3.1.3,LAB,3.1.3-LAB,"Crane support, deck",18537.6,Direct cost
+3.2.2,LAB,3.2.2-LAB,"Crane support, substructure",30895.999999999996,Direct cost
+3.2.3,LAB,3.2.3-LAB,"Crane support, deck",18537.6,Direct cost
+3.3.2,LAB,3.3.2-LAB,"Crane support, substructure",33985.6,Direct cost
+3.3.3,LAB,3.3.3-LAB,"Crane support, deck",18537.6,Direct cost
+4.2,LAB,4.2-LAB,"Crane support, station structure",30895.999999999996,Direct cost
+3.1.1,EQP,3.1.1-EQP,Pile cap concrete,19170.6768,Direct cost
+3.1.1,EQP,3.1.1-EQP,Pile cap rebar,3907.9200000000005,Direct cost
+3.1.1,EQP,3.1.1-EQP,Pile cap formwork,1329.4944,Direct cost
+3.1.2,EQP,3.1.2-EQP,Column concrete,30063.1068,Direct cost
+3.1.2,EQP,3.1.2-EQP,Column rebar,5748.756000000001,Direct cost
+3.1.2,EQP,3.1.2-EQP,Column formwork,3517.6206,Direct cost
+3.1.2,EQP,3.1.2-EQP,Pier cap concrete,19170.6768,Direct cost
+3.1.2,EQP,3.1.2-EQP,Pier cap rebar,4072.464,Direct cost
+3.1.2,EQP,3.1.2-EQP,Pier cap formwork,3139.0840000000003,Direct cost
+3.1.3,EQP,3.1.3-EQP,"Precast girders, 35 m",162650.28,Direct cost
+3.1.3,EQP,3.1.3-EQP,Deck concrete,18638.158,Direct cost
+3.1.3,EQP,3.1.3-EQP,Deck rebar,7126.812,Direct cost
+3.1.3,EQP,3.1.3-EQP,Deck formwork,6462.82,Direct cost
+3.2.1,EQP,3.2.1-EQP,Pile cap concrete,26843.7886,Direct cost
+3.2.1,EQP,3.2.1-EQP,Pile cap rebar,5475.2016,Direct cost
+3.2.1,EQP,3.2.1-EQP,Pile cap formwork,1594.93165,Direct cost
+3.2.2,EQP,3.2.2-EQP,Column concrete,27061.6372,Direct cost
+3.2.2,EQP,3.2.2-EQP,Column rebar,5172.852000000001,Direct cost
+3.2.2,EQP,3.2.2-EQP,Column formwork,3166.7817999999997,Direct cost
+3.2.2,EQP,3.2.2-EQP,Pier cap concrete,19170.6768,Direct cost
+3.2.2,EQP,3.2.2-EQP,Pier cap rebar,4072.464,Direct cost
+3.2.2,EQP,3.2.2-EQP,Pier cap formwork,3139.0840000000003,Direct cost
+3.2.3,EQP,3.2.3-EQP,"Precast girders, 35 m",162650.28,Direct cost
+3.2.3,EQP,3.2.3-EQP,Deck concrete,18638.158,Direct cost
+3.2.3,EQP,3.2.3-EQP,Deck rebar,7126.812,Direct cost
+3.2.3,EQP,3.2.3-EQP,Deck formwork,6462.82,Direct cost
+3.3.1,EQP,3.3.1-EQP,Pile cap concrete,23963.346,Direct cost
+3.3.1,EQP,3.3.1-EQP,Pile cap rebar,4886.9568,Direct cost
+3.3.1,EQP,3.3.1-EQP,Pile cap formwork,1562.6175500000002,Direct cost
+3.3.2,EQP,3.3.2-EQP,Column concrete,25294.643,Direct cost
+3.3.2,EQP,3.3.2-EQP,Column rebar,4833.4800000000005,Direct cost
+3.3.2,EQP,3.3.2-EQP,Column formwork,2959.0483,Direct cost
+3.3.2,EQP,3.3.2-EQP,Pier cap concrete,21082.9034,Direct cost
+3.3.2,EQP,3.3.2-EQP,Pier cap rebar,4479.710400000001,Direct cost
+3.3.2,EQP,3.3.2-EQP,Pier cap formwork,3452.9924,Direct cost
+3.3.3,EQP,3.3.3-EQP,"Precast girders, 35 m",162650.28,Direct cost
+3.3.3,EQP,3.3.3-EQP,Deck concrete,18638.158,Direct cost
+3.3.3,EQP,3.3.3-EQP,Deck rebar,7126.812,Direct cost
+3.3.3,EQP,3.3.3-EQP,Deck formwork,6462.82,Direct cost
+4.1,EQP,4.1-EQP,Pile cap concrete,22995.13,Direct cost
+4.1,EQP,4.1-EQP,Pile cap rebar,4689.504,Direct cost
+4.1,EQP,4.1-EQP,Pile cap formwork,1594.93165,Direct cost
+4.2,EQP,4.2-EQP,Structure concrete,51121.8048,Direct cost
+4.2,EQP,4.2-EQP,Structure rebar,12741.876000000002,Direct cost
+4.2,EQP,4.2-EQP,Structure formwork,11079.12,Direct cost
+3.1.1,EQP,3.1.1-EQP,Excavation in soil,43522.6976,Direct cost
+3.2.1,EQP,3.2.1-EQP,Excavation in soil,56591.3337,Direct cost
+3.3.1,EQP,3.3.1-EQP,Excavation in soil,17947.19935,Direct cost
+3.3.1,EQP,3.3.1-EQP,Excavation in rock,87045.3952,Direct cost
+4.1,EQP,4.1-EQP,Excavation in rock,130568.0928,Direct cost
+3.1.1,EQP,3.1.1-EQP,Backfill,17799.3641,Direct cost
+3.2.1,EQP,3.2.1-EQP,Backfill,21406.5442,Direct cost
+3.3.1,EQP,3.3.1-EQP,Backfill,20933.4714,Direct cost
+4.1,EQP,4.1-EQP,Backfill,21347.4101,Direct cost
+3.1.2,EQP,3.1.2-EQP,"Crane support, substructure",141544.8,Direct cost
+3.1.3,EQP,3.1.3-EQP,"Crane support, deck",84926.88,Direct cost
+3.2.2,EQP,3.2.2-EQP,"Crane support, substructure",141544.8,Direct cost
+3.2.3,EQP,3.2.3-EQP,"Crane support, deck",84926.88,Direct cost
+3.3.2,EQP,3.3.2-EQP,"Crane support, substructure",155699.28,Direct cost
+3.3.3,EQP,3.3.3-EQP,"Crane support, deck",84926.88,Direct cost
+4.2,EQP,4.2-EQP,"Crane support, station structure",141544.8,Direct cost
+3.1.1,SUB,3.1.1-SUB,Bored piles in soil,883520.0,Direct cost
+3.1.1,MAT,3.1.1-MAT,Pile cap concrete,213840.0,Direct cost
+3.1.1,MAT,3.1.1-MAT,Pile cap rebar,209000.0,Direct cost
+3.1.1,TMP,3.1.1-TMP,Pile cap formwork,16800.0,Direct cost
+3.1.2,MAT,3.1.2-MAT,Column concrete,198720.0,Direct cost
+3.1.2,MAT,3.1.2-MAT,Column rebar,245960.0,Direct cost
+3.1.2,TMP,3.1.2-TMP,Column formwork,55885.5,Direct cost
+3.1.2,MAT,3.1.2-MAT,Pier cap concrete,168960.0,Direct cost
+3.1.2,MAT,3.1.2-MAT,Pier cap rebar,174240.0,Direct cost
+3.1.2,TMP,3.1.2-TMP,Pier cap formwork,51000.0,Direct cost
+3.1.3,SUB,3.1.3-SUB,"Precast girders, 35 m",3800000.0,Direct cost
+3.1.3,MAT,3.1.3-MAT,Girder bearings,280000.0,Direct cost
+3.1.3,MAT,3.1.3-MAT,Deck concrete,308000.0,Direct cost
+3.1.3,MAT,3.1.3-MAT,Deck rebar,558250.0,Direct cost
+3.1.3,TMP,3.1.3-TMP,Deck formwork,157500.0,Direct cost
+3.1.3,SUB,3.1.3-SUB,Barriers,455000.0,Direct cost
+3.1.3,SUB,3.1.3-SUB,Deck drainage,105000.0,Direct cost
+3.2.1,SUB,3.2.1-SUB,Bored piles in soil,1759670.0,Direct cost
+3.2.1,MAT,3.2.1-MAT,Pile cap concrete,299376.0,Direct cost
+3.2.1,MAT,3.2.1-MAT,Pile cap rebar,292820.0,Direct cost
+3.2.1,TMP,3.2.1-TMP,Pile cap formwork,20160.0,Direct cost
+3.2.2,MAT,3.2.2-MAT,Column concrete,178816.0,Direct cost
+3.2.2,MAT,3.2.2-MAT,Column rebar,221320.0,Direct cost
+3.2.2,TMP,3.2.2-TMP,Column formwork,50292.0,Direct cost
+3.2.2,MAT,3.2.2-MAT,Pier cap concrete,168960.0,Direct cost
+3.2.2,MAT,3.2.2-MAT,Pier cap rebar,174240.0,Direct cost
+3.2.2,TMP,3.2.2-TMP,Pier cap formwork,51000.0,Direct cost
+3.2.3,SUB,3.2.3-SUB,"Precast girders, 35 m",3800000.0,Direct cost
+3.2.3,MAT,3.2.3-MAT,Girder bearings,280000.0,Direct cost
+3.2.3,MAT,3.2.3-MAT,Deck concrete,308000.0,Direct cost
+3.2.3,MAT,3.2.3-MAT,Deck rebar,558250.0,Direct cost
+3.2.3,TMP,3.2.3-TMP,Deck formwork,157500.0,Direct cost
+3.2.3,SUB,3.2.3-SUB,Barriers,455000.0,Direct cost
+3.2.3,SUB,3.2.3-SUB,Deck drainage,105000.0,Direct cost
+3.3.1,SUB,3.3.1-SUB,Bored piles in soil,607420.0,Direct cost
+3.3.1,SUB,3.3.1-SUB,Bored piles in rock,644640.0,Direct cost
+3.3.1,MAT,3.3.1-MAT,Pile cap concrete,267300.0,Direct cost
+3.3.1,MAT,3.3.1-MAT,Pile cap rebar,261360.0,Direct cost
+3.3.1,TMP,3.3.1-TMP,Pile cap formwork,19740.0,Direct cost
+3.3.2,MAT,3.3.2-MAT,Column concrete,167200.0,Direct cost
+3.3.2,MAT,3.3.2-MAT,Column rebar,206800.0,Direct cost
+3.3.2,TMP,3.3.2-TMP,Column formwork,47025.0,Direct cost
+3.3.2,MAT,3.3.2-MAT,Pier cap concrete,185856.0,Direct cost
+3.3.2,MAT,3.3.2-MAT,Pier cap rebar,191620.0,Direct cost
+3.3.2,TMP,3.3.2-TMP,Pier cap formwork,56100.0,Direct cost
+3.3.3,SUB,3.3.3-SUB,"Precast girders, 35 m",3800000.0,Direct cost
+3.3.3,MAT,3.3.3-MAT,Girder bearings,280000.0,Direct cost
+3.3.3,MAT,3.3.3-MAT,Deck concrete,308000.0,Direct cost
+3.3.3,MAT,3.3.3-MAT,Deck rebar,558250.0,Direct cost
+3.3.3,TMP,3.3.3-TMP,Deck formwork,157500.0,Direct cost
+3.3.3,SUB,3.3.3-SUB,Barriers,455000.0,Direct cost
+3.3.3,SUB,3.3.3-SUB,Deck drainage,105000.0,Direct cost
+4.1,SUB,4.1-SUB,Bored piles in rock,979200.0,Direct cost
+4.1,MAT,4.1-MAT,Pile cap concrete,256608.0,Direct cost
+4.1,MAT,4.1-MAT,Pile cap rebar,250800.0,Direct cost
+4.1,TMP,4.1-TMP,Pile cap formwork,20160.0,Direct cost
+4.2,MAT,4.2-MAT,Structure concrete,475200.0,Direct cost
+4.2,MAT,4.2-MAT,Structure rebar,619520.0,Direct cost
+4.2,TMP,4.2-TMP,Structure formwork,180000.0,Direct cost
+4.3.1,SUB,4.3.1-SUB,Platforms,520000.0,Direct cost
+4.3.1,SUB,4.3.1-SUB,Platform edge protection,240000.0,Direct cost
+4.3.2,SUB,4.3.2-SUB,Concourse,1500000.0,Direct cost
+4.3.3,SUB,4.3.3-SUB,Roof and canopy,3500000.0,Direct cost
+4.3.3,SUB,4.3.3-SUB,Walls and glazing,2160000.0,Direct cost
+4.3.4,SUB,4.3.4-SUB,Finishes,1800000.0,Direct cost
+4.4.1,SUB,4.4.1-SUB,Escalators,2400000.0,Direct cost
+4.4.1,SUB,4.4.1-SUB,Elevators,1300000.0,Direct cost
+4.4.1,SUB,4.4.1-SUB,Stairs,1000000.0,Direct cost
+4.4.2,SUB,4.4.2-SUB,Mechanical and electrical,5400000.0,Direct cost
+2.1,SUB,2.1-SUB,Water main and sewer relocation,2700000.0,Direct cost
+2.2,SUB,2.2-SUB,Gas line relocation,1000000.0,Direct cost
+2.3,SUB,2.3-SUB,Electrical and telecom duct bank,2400000.0,Direct cost
+5.1,SUB,5.1-SUB,Roadway reinstatement,2880000.0,Direct cost
+5.1,SUB,5.1-SUB,Sidewalks,1500000.0,Direct cost
+5.2,SUB,5.2-SUB,Street light poles,900000.0,Direct cost
+5.2,SUB,5.2-SUB,Landscaping,480000.0,Direct cost
+3.1.1,SUB,3.1.1-SUB,Surplus soil haul and disposal,32400.0,Direct cost
+3.2.1,SUB,3.2.1-SUB,Surplus soil haul and disposal,45360.0,Direct cost
+3.3.1,SUB,3.3.1-SUB,Surplus soil haul and disposal,40500.0,Direct cost
+4.1,SUB,4.1-SUB,Surplus soil haul and disposal,38880.0,Direct cost
+3.2.3,TMP,3.2.3-TMP,"Crane mats, zone B",32000.0,Direct cost
+3.3.3,TMP,3.3.3-TMP,"Crane mats, zone B",8000.0,Direct cost
+1.2,LAB,1.2-LAB,Project manager,792000.0,Site indirects
+1.2,LAB,1.2-LAB,"Site superintendent, guideway",646651.2,Site indirects
+1.2,LAB,1.2-LAB,"Site superintendent, station",538876.0,Site indirects
+1.2,LAB,1.2-LAB,Field engineers,1814716.8,Site indirects
+1.2,LAB,1.2-LAB,Project controls manager,576000.0,Site indirects
+1.2,LAB,1.2-LAB,Cost controller,396000.0,Site indirects
+1.2,LAB,1.2-LAB,Scheduler,432000.0,Site indirects
+1.2,LAB,1.2-LAB,Quality manager,468000.0,Site indirects
+1.2,LAB,1.2-LAB,Health and safety coordinators,1016620.8,Site indirects
+1.2,LAB,1.2-LAB,Surveyors,780104.0000000001,Site indirects
+1.2,LAB,1.2-LAB,Clerks and document control,658070.4,Site indirects
+6.1,TMP,6.1-TMP,Site offices and trailers,900000.0,Site indirects
+6.1,OTH,6.1-OTH,Temporary utilities,288000.0,Site indirects
+6.1,OTH,6.1-OTH,Site security outside working hours,1108800.0,Site indirects
+6.1,TMP,6.1-TMP,Mobilization and demobilization,750000.0,Site indirects
+6.2,EQP,6.2-EQP,Shared equipment,1080000.0,Site indirects
+6.3,SUB,6.3-SUB,"Traffic management, initial setup",400000.0,Site indirects
+6.3,SUB,6.3-SUB,"Traffic management, ongoing",2340000.0,Site indirects
+6.4,OTH,6.4-OTH,Insurance and bonds,1461561.8294843999,Site indirects
+6.4,OTH,6.4-OTH,Permits and statutory fees (provisional allowance),331060.201079,Site indirects
+1.1,ENG,1.1-ENG,Design completion (design subconsultant),3972722.412948,Design completion
+3.1.2,MAT,3.1.2-MAT,Allowance: embedded items and miscellaneous metals,31043.843444,Allowances
+3.2.2,MAT,3.2.2-MAT,Allowance: embedded items and miscellaneous metals,29482.444236,Allowances
+3.3.2,MAT,3.3.2-MAT,Allowance: embedded items and miscellaneous metals,30108.084150000002,Allowances
+4.2,MAT,4.2-MAT,Allowance: embedded items and miscellaneous metals,41833.592336,Allowances
+3.1.1,TMP,3.1.1-TMP,Allowance: winter protection for concrete,28372.528436000004,Allowances
+3.1.2,TMP,3.1.2-TMP,Allowance: winter protection for concrete,62087.686888,Allowances
+3.1.3,TMP,3.1.3-TMP,Allowance: winter protection for concrete,81634.158,Allowances
+3.2.1,TMP,3.2.1-TMP,Allowance: winter protection for concrete,38835.35179,Allowances
+3.2.2,TMP,3.2.2-TMP,Allowance: winter protection for concrete,58964.888472,Allowances
+3.2.3,TMP,3.2.3-TMP,Allowance: winter protection for concrete,82914.158,Allowances
+3.3.1,TMP,3.3.1-TMP,Allowance: winter protection for concrete,38731.548492,Allowances
+3.3.2,TMP,3.3.2-TMP,Allowance: winter protection for concrete,60216.168300000005,Allowances
+3.3.3,TMP,3.3.3-TMP,Allowance: winter protection for concrete,81954.158,Allowances
+4.1,TMP,4.1-TMP,Allowance: winter protection for concrete,39440.177582000004,Allowances
+4.2,TMP,4.2-TMP,Allowance: winter protection for concrete,83667.184672,Allowances
+3.2.1,SUB,3.2.1-SUB,Allowance: dewatering in soft clay,160000.0,Allowances
+3.3.1,SUB,3.3.1-SUB,Allowance: dewatering in soft clay,60000.0,Allowances
+1.2,OTH,1.2-OTH,Allowance: testing and inspection,331060.201079,Allowances

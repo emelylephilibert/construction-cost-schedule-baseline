@@ -1,0 +1,205 @@
+wbs_code,item,cost_type,cost,cost_code,area
+3.1.1,Pile cap concrete,LAB,34933.536,3.1.1-LAB,Guideway
+3.1.1,Pile cap rebar,LAB,78158.40000000001,3.1.1-LAB,Guideway
+3.1.1,Pile cap formwork,LAB,26589.888,3.1.1-LAB,Guideway
+3.1.2,Column concrete,LAB,54782.136,3.1.2-LAB,Guideway
+3.1.2,Column rebar,LAB,114975.12000000001,3.1.2-LAB,Guideway
+3.1.2,Column formwork,LAB,70352.412,3.1.2-LAB,Guideway
+3.1.2,Pier cap concrete,LAB,34933.536,3.1.2-LAB,Guideway
+3.1.2,Pier cap rebar,LAB,81449.28,3.1.2-LAB,Guideway
+3.1.2,Pier cap formwork,LAB,62781.68,3.1.2-LAB,Guideway
+3.1.3,"Precast girders, 35 m",LAB,133005.6,3.1.3-LAB,Guideway
+3.1.3,Deck concrete,LAB,33963.159999999996,3.1.3-LAB,Guideway
+3.1.3,Deck rebar,LAB,142536.24,3.1.3-LAB,Guideway
+3.1.3,Deck formwork,LAB,129256.4,3.1.3-LAB,Guideway
+3.2.1,Pile cap concrete,LAB,48915.772,3.2.1-LAB,Guideway
+3.2.1,Pile cap rebar,LAB,109504.03199999999,3.2.1-LAB,Guideway
+3.2.1,Pile cap formwork,LAB,31898.632999999998,3.2.1-LAB,Guideway
+3.2.2,Column concrete,LAB,49312.744,3.2.2-LAB,Guideway
+3.2.2,Column rebar,LAB,103457.04000000001,3.2.2-LAB,Guideway
+3.2.2,Column formwork,LAB,63335.63599999999,3.2.2-LAB,Guideway
+3.2.2,Pier cap concrete,LAB,34933.536,3.2.2-LAB,Guideway
+3.2.2,Pier cap rebar,LAB,81449.28,3.2.2-LAB,Guideway
+3.2.2,Pier cap formwork,LAB,62781.68,3.2.2-LAB,Guideway
+3.2.3,"Precast girders, 35 m",LAB,133005.6,3.2.3-LAB,Guideway
+3.2.3,Deck concrete,LAB,33963.159999999996,3.2.3-LAB,Guideway
+3.2.3,Deck rebar,LAB,142536.24,3.2.3-LAB,Guideway
+3.2.3,Deck formwork,LAB,129256.4,3.2.3-LAB,Guideway
+3.3.1,Pile cap concrete,LAB,43666.92,3.3.1-LAB,Guideway
+3.3.1,Pile cap rebar,LAB,97739.136,3.3.1-LAB,Guideway
+3.3.1,Pile cap formwork,LAB,31252.351000000002,3.3.1-LAB,Guideway
+3.3.2,Column concrete,LAB,46092.86,3.3.2-LAB,Guideway
+3.3.2,Column rebar,LAB,96669.6,3.3.2-LAB,Guideway
+3.3.2,Column formwork,LAB,59180.96599999999,3.3.2-LAB,Guideway
+3.3.2,Pier cap concrete,LAB,38418.068,3.3.2-LAB,Guideway
+3.3.2,Pier cap rebar,LAB,89594.20800000001,3.3.2-LAB,Guideway
+3.3.2,Pier cap formwork,LAB,69059.848,3.3.2-LAB,Guideway
+3.3.3,"Precast girders, 35 m",LAB,133005.6,3.3.3-LAB,Guideway
+3.3.3,Deck concrete,LAB,33963.159999999996,3.3.3-LAB,Guideway
+3.3.3,Deck rebar,LAB,142536.24,3.3.3-LAB,Guideway
+3.3.3,Deck formwork,LAB,129256.4,3.3.3-LAB,Guideway
+4.1,Pile cap concrete,LAB,41902.6,4.1-LAB,Station
+4.1,Pile cap rebar,LAB,93790.08,4.1-LAB,Station
+4.1,Pile cap formwork,LAB,31898.632999999998,4.1-LAB,Station
+4.2,Structure concrete,LAB,93156.09599999999,4.2-LAB,Station
+4.2,Structure rebar,LAB,254837.52000000002,4.2-LAB,Station
+4.2,Structure formwork,LAB,221582.4,4.2-LAB,Station
+3.1.1,Excavation in soil,LAB,31413.951999999997,3.1.1-LAB,Guideway
+3.2.1,Excavation in soil,LAB,40846.674,3.2.1-LAB,Guideway
+3.3.1,Excavation in soil,LAB,12953.987000000001,3.3.1-LAB,Guideway
+3.3.1,Excavation in rock,LAB,62827.903999999995,3.3.1-LAB,Guideway
+4.1,Excavation in rock,LAB,94241.856,4.1-LAB,Station
+3.1.1,Backfill,LAB,12847.282000000001,3.1.1-LAB,Guideway
+3.2.1,Backfill,LAB,15450.884000000002,3.2.1-LAB,Guideway
+3.3.1,Backfill,LAB,15109.428,3.3.1-LAB,Guideway
+4.1,Backfill,LAB,15408.202000000001,4.1-LAB,Station
+3.1.2,"Crane support, substructure",LAB,30895.999999999996,3.1.2-LAB,Guideway
+3.1.3,"Crane support, deck",LAB,18537.6,3.1.3-LAB,Guideway
+3.2.2,"Crane support, substructure",LAB,30895.999999999996,3.2.2-LAB,Guideway
+3.2.3,"Crane support, deck",LAB,18537.6,3.2.3-LAB,Guideway
+3.3.2,"Crane support, substructure",LAB,33985.6,3.3.2-LAB,Guideway
+3.3.3,"Crane support, deck",LAB,18537.6,3.3.3-LAB,Guideway
+4.2,"Crane support, station structure",LAB,30895.999999999996,4.2-LAB,Station
+3.1.1,Pile cap concrete,EQP,19170.6768,3.1.1-EQP,Guideway
+3.1.1,Pile cap rebar,EQP,3907.9200000000005,3.1.1-EQP,Guideway
+3.1.1,Pile cap formwork,EQP,1329.4944,3.1.1-EQP,Guideway
+3.1.2,Column concrete,EQP,30063.1068,3.1.2-EQP,Guideway
+3.1.2,Column rebar,EQP,5748.756000000001,3.1.2-EQP,Guideway
+3.1.2,Column formwork,EQP,3517.6206,3.1.2-EQP,Guideway
+3.1.2,Pier cap concrete,EQP,19170.6768,3.1.2-EQP,Guideway
+3.1.2,Pier cap rebar,EQP,4072.464,3.1.2-EQP,Guideway
+3.1.2,Pier cap formwork,EQP,3139.0840000000003,3.1.2-EQP,Guideway
+3.1.3,"Precast girders, 35 m",EQP,162650.28,3.1.3-EQP,Guideway
+3.1.3,Deck concrete,EQP,18638.158,3.1.3-EQP,Guideway
+3.1.3,Deck rebar,EQP,7126.812,3.1.3-EQP,Guideway
+3.1.3,Deck formwork,EQP,6462.82,3.1.3-EQP,Guideway
+3.2.1,Pile cap concrete,EQP,26843.7886,3.2.1-EQP,Guideway
+3.2.1,Pile cap rebar,EQP,5475.2016,3.2.1-EQP,Guideway
+3.2.1,Pile cap formwork,EQP,1594.93165,3.2.1-EQP,Guideway
+3.2.2,Column concrete,EQP,27061.6372,3.2.2-EQP,Guideway
+3.2.2,Column rebar,EQP,5172.852000000001,3.2.2-EQP,Guideway
+3.2.2,Column formwork,EQP,3166.7817999999997,3.2.2-EQP,Guideway
+3.2.2,Pier cap concrete,EQP,19170.6768,3.2.2-EQP,Guideway
+3.2.2,Pier cap rebar,EQP,4072.464,3.2.2-EQP,Guideway
+3.2.2,Pier cap formwork,EQP,3139.0840000000003,3.2.2-EQP,Guideway
+3.2.3,"Precast girders, 35 m",EQP,162650.28,3.2.3-EQP,Guideway
+3.2.3,Deck concrete,EQP,18638.158,3.2.3-EQP,Guideway
+3.2.3,Deck rebar,EQP,7126.812,3.2.3-EQP,Guideway
+3.2.3,Deck formwork,EQP,6462.82,3.2.3-EQP,Guideway
+3.3.1,Pile cap concrete,EQP,23963.346,3.3.1-EQP,Guideway
+3.3.1,Pile cap rebar,EQP,4886.9568,3.3.1-EQP,Guideway
+3.3.1,Pile cap formwork,EQP,1562.6175500000002,3.3.1-EQP,Guideway
+3.3.2,Column concrete,EQP,25294.643,3.3.2-EQP,Guideway
+3.3.2,Column rebar,EQP,4833.4800000000005,3.3.2-EQP,Guideway
+3.3.2,Column formwork,EQP,2959.0483,3.3.2-EQP,Guideway
+3.3.2,Pier cap concrete,EQP,21082.9034,3.3.2-EQP,Guideway
+3.3.2,Pier cap rebar,EQP,4479.710400000001,3.3.2-EQP,Guideway
+3.3.2,Pier cap formwork,EQP,3452.9924,3.3.2-EQP,Guideway
+3.3.3,"Precast girders, 35 m",EQP,162650.28,3.3.3-EQP,Guideway
+3.3.3,Deck concrete,EQP,18638.158,3.3.3-EQP,Guideway
+3.3.3,Deck rebar,EQP,7126.812,3.3.3-EQP,Guideway
+3.3.3,Deck formwork,EQP,6462.82,3.3.3-EQP,Guideway
+4.1,Pile cap concrete,EQP,22995.13,4.1-EQP,Station
+4.1,Pile cap rebar,EQP,4689.504,4.1-EQP,Station
+4.1,Pile cap formwork,EQP,1594.93165,4.1-EQP,Station
+4.2,Structure concrete,EQP,51121.8048,4.2-EQP,Station
+4.2,Structure rebar,EQP,12741.876000000002,4.2-EQP,Station
+4.2,Structure formwork,EQP,11079.12,4.2-EQP,Station
+3.1.1,Excavation in soil,EQP,43522.6976,3.1.1-EQP,Guideway
+3.2.1,Excavation in soil,EQP,56591.3337,3.2.1-EQP,Guideway
+3.3.1,Excavation in soil,EQP,17947.19935,3.3.1-EQP,Guideway
+3.3.1,Excavation in rock,EQP,87045.3952,3.3.1-EQP,Guideway
+4.1,Excavation in rock,EQP,130568.0928,4.1-EQP,Station
+3.1.1,Backfill,EQP,17799.3641,3.1.1-EQP,Guideway
+3.2.1,Backfill,EQP,21406.5442,3.2.1-EQP,Guideway
+3.3.1,Backfill,EQP,20933.4714,3.3.1-EQP,Guideway
+4.1,Backfill,EQP,21347.4101,4.1-EQP,Station
+3.1.2,"Crane support, substructure",EQP,141544.8,3.1.2-EQP,Guideway
+3.1.3,"Crane support, deck",EQP,84926.88,3.1.3-EQP,Guideway
+3.2.2,"Crane support, substructure",EQP,141544.8,3.2.2-EQP,Guideway
+3.2.3,"Crane support, deck",EQP,84926.88,3.2.3-EQP,Guideway
+3.3.2,"Crane support, substructure",EQP,155699.28,3.3.2-EQP,Guideway
+3.3.3,"Crane support, deck",EQP,84926.88,3.3.3-EQP,Guideway
+4.2,"Crane support, station structure",EQP,141544.8,4.2-EQP,Station
+3.1.1,Bored piles in soil,SUB,883520.0,3.1.1-SUB,Guideway
+3.1.1,Pile cap concrete,MAT,213840.0,3.1.1-MAT,Guideway
+3.1.1,Pile cap rebar,MAT,209000.0,3.1.1-MAT,Guideway
+3.1.1,Pile cap formwork,TMP,16800.0,3.1.1-TMP,Guideway
+3.1.2,Column concrete,MAT,198720.0,3.1.2-MAT,Guideway
+3.1.2,Column rebar,MAT,245960.0,3.1.2-MAT,Guideway
+3.1.2,Column formwork,TMP,55885.5,3.1.2-TMP,Guideway
+3.1.2,Pier cap concrete,MAT,168960.0,3.1.2-MAT,Guideway
+3.1.2,Pier cap rebar,MAT,174240.0,3.1.2-MAT,Guideway
+3.1.2,Pier cap formwork,TMP,51000.0,3.1.2-TMP,Guideway
+3.1.3,"Precast girders, 35 m",SUB,3800000.0,3.1.3-SUB,Guideway
+3.1.3,Girder bearings,MAT,280000.0,3.1.3-MAT,Guideway
+3.1.3,Deck concrete,MAT,308000.0,3.1.3-MAT,Guideway
+3.1.3,Deck rebar,MAT,558250.0,3.1.3-MAT,Guideway
+3.1.3,Deck formwork,TMP,157500.0,3.1.3-TMP,Guideway
+3.1.3,Barriers,SUB,455000.0,3.1.3-SUB,Guideway
+3.1.3,Deck drainage,SUB,105000.0,3.1.3-SUB,Guideway
+3.2.1,Bored piles in soil,SUB,1759670.0,3.2.1-SUB,Guideway
+3.2.1,Pile cap concrete,MAT,299376.0,3.2.1-MAT,Guideway
+3.2.1,Pile cap rebar,MAT,292820.0,3.2.1-MAT,Guideway
+3.2.1,Pile cap formwork,TMP,20160.0,3.2.1-TMP,Guideway
+3.2.2,Column concrete,MAT,178816.0,3.2.2-MAT,Guideway
+3.2.2,Column rebar,MAT,221320.0,3.2.2-MAT,Guideway
+3.2.2,Column formwork,TMP,50292.0,3.2.2-TMP,Guideway
+3.2.2,Pier cap concrete,MAT,168960.0,3.2.2-MAT,Guideway
+3.2.2,Pier cap rebar,MAT,174240.0,3.2.2-MAT,Guideway
+3.2.2,Pier cap formwork,TMP,51000.0,3.2.2-TMP,Guideway
+3.2.3,"Precast girders, 35 m",SUB,3800000.0,3.2.3-SUB,Guideway
+3.2.3,Girder bearings,MAT,280000.0,3.2.3-MAT,Guideway
+3.2.3,Deck concrete,MAT,308000.0,3.2.3-MAT,Guideway
+3.2.3,Deck rebar,MAT,558250.0,3.2.3-MAT,Guideway
+3.2.3,Deck formwork,TMP,157500.0,3.2.3-TMP,Guideway
+3.2.3,Barriers,SUB,455000.0,3.2.3-SUB,Guideway
+3.2.3,Deck drainage,SUB,105000.0,3.2.3-SUB,Guideway
+3.3.1,Bored piles in soil,SUB,607420.0,3.3.1-SUB,Guideway
+3.3.1,Bored piles in rock,SUB,644640.0,3.3.1-SUB,Guideway
+3.3.1,Pile cap concrete,MAT,267300.0,3.3.1-MAT,Guideway
+3.3.1,Pile cap rebar,MAT,261360.0,3.3.1-MAT,Guideway
+3.3.1,Pile cap formwork,TMP,19740.0,3.3.1-TMP,Guideway
+3.3.2,Column concrete,MAT,167200.0,3.3.2-MAT,Guideway
+3.3.2,Column rebar,MAT,206800.0,3.3.2-MAT,Guideway
+3.3.2,Column formwork,TMP,47025.0,3.3.2-TMP,Guideway
+3.3.2,Pier cap concrete,MAT,185856.0,3.3.2-MAT,Guideway
+3.3.2,Pier cap rebar,MAT,191620.0,3.3.2-MAT,Guideway
+3.3.2,Pier cap formwork,TMP,56100.0,3.3.2-TMP,Guideway
+3.3.3,"Precast girders, 35 m",SUB,3800000.0,3.3.3-SUB,Guideway
+3.3.3,Girder bearings,MAT,280000.0,3.3.3-MAT,Guideway
+3.3.3,Deck concrete,MAT,308000.0,3.3.3-MAT,Guideway
+3.3.3,Deck rebar,MAT,558250.0,3.3.3-MAT,Guideway
+3.3.3,Deck formwork,TMP,157500.0,3.3.3-TMP,Guideway
+3.3.3,Barriers,SUB,455000.0,3.3.3-SUB,Guideway
+3.3.3,Deck drainage,SUB,105000.0,3.3.3-SUB,Guideway
+4.1,Bored piles in rock,SUB,979200.0,4.1-SUB,Station
+4.1,Pile cap concrete,MAT,256608.0,4.1-MAT,Station
+4.1,Pile cap rebar,MAT,250800.0,4.1-MAT,Station
+4.1,Pile cap formwork,TMP,20160.0,4.1-TMP,Station
+4.2,Structure concrete,MAT,475200.0,4.2-MAT,Station
+4.2,Structure rebar,MAT,619520.0,4.2-MAT,Station
+4.2,Structure formwork,TMP,180000.0,4.2-TMP,Station
+4.3.1,Platforms,SUB,520000.0,4.3.1-SUB,Station
+4.3.1,Platform edge protection,SUB,240000.0,4.3.1-SUB,Station
+4.3.2,Concourse,SUB,1500000.0,4.3.2-SUB,Station
+4.3.3,Roof and canopy,SUB,3500000.0,4.3.3-SUB,Station
+4.3.3,Walls and glazing,SUB,2160000.0,4.3.3-SUB,Station
+4.3.4,Finishes,SUB,1800000.0,4.3.4-SUB,Station
+4.4.1,Escalators,SUB,2400000.0,4.4.1-SUB,Station
+4.4.1,Elevators,SUB,1300000.0,4.4.1-SUB,Station
+4.4.1,Stairs,SUB,1000000.0,4.4.1-SUB,Station
+4.4.2,Mechanical and electrical,SUB,5400000.0,4.4.2-SUB,Station
+2.1,Water main and sewer relocation,SUB,2700000.0,2.1-SUB,Utilities relocation
+2.2,Gas line relocation,SUB,1000000.0,2.2-SUB,Utilities relocation
+2.3,Electrical and telecom duct bank,SUB,2400000.0,2.3-SUB,Utilities relocation
+5.1,Roadway reinstatement,SUB,2880000.0,5.1-SUB,Roads and urban restoration
+5.1,Sidewalks,SUB,1500000.0,5.1-SUB,Roads and urban restoration
+5.2,Street light poles,SUB,900000.0,5.2-SUB,Roads and urban restoration
+5.2,Landscaping,SUB,480000.0,5.2-SUB,Roads and urban restoration
+3.1.1,Surplus soil haul and disposal,SUB,32400.0,3.1.1-SUB,Guideway
+3.2.1,Surplus soil haul and disposal,SUB,45360.0,3.2.1-SUB,Guideway
+3.3.1,Surplus soil haul and disposal,SUB,40500.0,3.3.1-SUB,Guideway
+4.1,Surplus soil haul and disposal,SUB,38880.0,4.1-SUB,Station
+3.2.3,"Crane mats, zone B",TMP,32000.0,3.2.3-TMP,Guideway
+3.3.3,"Crane mats, zone B",TMP,8000.0,3.3.3-TMP,Guideway

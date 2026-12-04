@@ -1,0 +1,20 @@
+role,category,sqi_name,base_rate,premium,base_plus_premium,cnesst,total_regular,total_time_and_half,pdf_page
+Carpenter,Crew,Charpentier-menuisier - Compagnon,50.24,0,50.24,3.63,78.01,104.25,2
+Carpenter foreman,Crew,Charpentier-menuisier - Chef de groupe,50.24,5.02,55.26,3.98,84.81,113.69,2
+Concrete finisher,Crew,Cimentier-applicateur - Compagnon,49.15,0,49.15,4.23,77.38,102.38,2
+Rebar worker,Crew,Poseur d'armature du béton (ferrailleur) - Compagnon,51.32,0,51.32,4.39,80.59,106.71,3
+Crane operator,Crew,Grutier - classe A - Compagnon,50.87,0,50.87,2.27,77.24,105.21,3
+Erector,Crew,Monteur-assembleur - Compagnon,51.32,0,51.32,4.46,80.75,106.81,4
+Heavy equipment operator,Crew,Opér.d'équipement lourd-cl. A - Compagnon,46.58,0,46.58,2.1,72.37,97.98,5
+Excavator operator,Crew,Opér.de pelles mécaniques - A - Compagnon,49.51,0,49.51,2.23,76.26,103.48,5
+Concrete pump operator,Crew,Opér. pompes à bét. (mât de distr.-42 m) - Compagnon,46.03,0,46.03,3.96,72.66,96.07,5
+Labourer,Crew,Manœuvre (journalier),41.02,0,41.02,1.87,64.78,87.32,7
+Concrete finisher foreman,Crew,Cimentier-applicateur - Chef de groupe,49.15,4.92,54.07,4.63,84.1,111.61,2
+Rebar foreman,Crew,Poseur d'armature du béton (ferrailleur) - Chef de groupe,51.32,6.16,57.48,4.89,89.0,118.27,3
+Erector foreman,Crew,Monteur-assembleur - Chef de groupe,51.32,6.16,57.48,4.97,89.17,118.37,4
+Site superintendent,Site staff,Surintendant de chantier,70.34,0,70.34,3.09,103.63,142.33,8
+Engineer,Site staff,Ingénieur,65.3,0,65.3,2.88,96.94,132.87,8
+Health and safety coordinator,Site staff,Coordonnateur en santé sécurité COSS,53.64,0,53.64,2.38,81.46,110.96,8
+Surveyor,Site staff,Arpenteur (Genie civil et voire),50.07,0,50.07,0.32,75.01,104.47,7
+Clerk,Site staff,Commis,32.93,0,32.93,0.21,52.73,72.13,7
+Guard,Site staff,Gardien,38.75,0,38.75,0.25,60.24,83.05,7
