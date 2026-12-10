@@ -4,7 +4,7 @@ Contractor bid baseline for a fictional elevated light rail (LRT) station and gu
 
 *All project information, names and data in this repository are fictional and for illustration only.*
 
-**Status:** work in progress. Mini projects 1 and 2 of 6, The Cost Structure and The Estimate, are complete.
+**Status:** work in progress. Mini projects 1 to 3 of 6, The Cost Structure, The Estimate and The Escalation, are complete.
 
 ## The project
 
@@ -26,7 +26,7 @@ Each mini project is self-contained: its folder in `sections/` holds its noteboo
 |---|---|---|---|
 | 1 | [The Cost Structure](sections/01_the-cost-structure/) | WBS and cost codes | Complete |
 | 2 | [The Estimate](sections/02_the-estimate/) | Estimating and benchmarking | Complete |
-| 3 | The Escalation | Escalation | Planned |
+| 3 | [The Escalation](sections/03_the-escalation/) | Escalation and price indices | Complete |
 | 4 | The Schedule | Planning and resource planning | Planned |
 | 5 | The Risk | Risk and contingency, schedule risk analysis (QSRA) | Planned |
 | 6 | The Baseline | Joint cost and schedule risk, baseline and cash flow | Planned |
@@ -64,12 +64,29 @@ The Class 3 bid estimate, priced bottom-up on the cost codes of The Cost Structu
 - `02_the_estimate.xlsx`: the workbook, with the assumptions, labour rates, crews, productivity, unit rates, takeoff, estimate lines, indirects, bid summary, baseline budget, benchmark and glossary. The estimate is built with formulas, so changing an assumption, such as design growth, updates the quantities, the lines and the bid.
 - `02_the_estimate.pdf`: the Basis of Estimate (BOE-01, revision 0), the controlled document that records the scope, methods, assumptions, exclusions and benchmark of the bid.
 
+## 3. The Escalation
+
+The escalation allowance of the bid: how much the estimate in September 2026 dollars grows by the months when the money is spent, from January 2027 to March 2030.
+
+- **Spend profiles:** direct cost and allowances on a symmetric S-curve, site indirects evenly over the 36 months of construction and design completion over 2027. The profiles are provisional until The Schedule.
+- **Cost content:** every cost line, subcontracts included, split into labour, materials, fuel, equipment and general, and a fixed share. By content, labour is 34.8% and materials 36.2% of the field cost, against 14% and 10% by cost type.
+- **Rates:** labour from the Quebec civil engineering and roads collective agreement, with the 2029 increase assumed; materials (IPPI P63), fuel (80% diesel and 20% gasoline, Montréal) and equipment and general costs (CPI Montréal) forecast with a random walk with drift on January 2010 to September 2026 data, with the volatility corrected for autocorrelation.
+- **Allowance:** \$7.81M, the expected value of the forecast. The field cost rises from \$88.30M to \$95.38M in year of expenditure dollars and the bid before contingency from \$97.35M to \$105.16M; 86% of the allowance falls in 2028 and 2029.
+- **Sensitivity:** trends estimated on 2021 to 2026 raise the allowance to \$12.59M, 92% of it through their higher drift; the S-curve shape moves it between \$6.86M and \$8.75M, and the content weights by only \$0.06M.
+- **Range:** 10,000 correlated price paths give a P50 of \$7.66M, a P80 of \$10.28M and a P90 of \$11.84M, a gross exposure before any price risk is transferred to subcontractors at buyout. Two robustness checks, explicit autocorrelation and a historical block bootstrap, keep the P80 within 3%, while the bootstrap raises the P90 to \$15.01M, so both distributions go to The Risk.
+
+**Files**
+
+- `03_the_escalation.ipynb`: the notebook, from the inputs to the allowance, the sensitivity analysis, the simulation and its robustness checks.
+- `03_the_escalation.xlsx`: the workbook, with the assumptions, spend profiles, content weights, index forecasts, monthly escalation, the bid in year of expenditure dollars, the escalation by control account, the sensitivity analysis, the simulation and the glossary.
+- `03_the_escalation_ESC-01.pdf`: the Escalation Allowance Basis (ESC-01, revision 0), the controlled document that records the method, the assumptions, the allowance and its range.
+
 ## Repository structure
 
     data/
       reference/      structure tables: wbs.csv, cost_types.csv
       raw/            dated snapshots of public data (labour rates, benchmarks, price indexes)
-      processed/      outputs read by the mini projects: cost codes, takeoff, estimate lines, bid summary, baseline budget
+      processed/      outputs read by the mini projects: cost codes, takeoff, estimate lines, bid summary, baseline budget, escalation and simulations
     sections/
       01_the-cost-structure/
         01_the_cost_structure.ipynb
@@ -79,12 +96,16 @@ The Class 3 bid estimate, priced bottom-up on the cost codes of The Cost Structu
         02_the_estimate.ipynb
         02_the_estimate.xlsx
         02_the_estimate.pdf
+      03_the-escalation/
+        03_the_escalation.ipynb
+        03_the_escalation.xlsx
+        03_the_escalation_ESC-01.pdf
 
 ## How to reproduce
 
 1. Clone the repository.
 2. Install the requirements: `pip install -r requirements.txt` (Python 3.13; versions pinned to those used for the notebooks)
-3. Run the notebooks in order, all cells: `sections/01_the-cost-structure/01_the_cost_structure.ipynb`, then `sections/02_the-estimate/02_the_estimate.ipynb`, which reads the cost code list produced by the first. Outside Google Colab, the notebooks read the data from the repository folders.
+3. Run the notebooks in order, all cells: `sections/01_the-cost-structure/01_the_cost_structure.ipynb`, then `sections/02_the-estimate/02_the_estimate.ipynb`, which reads the cost code list produced by the first, then `sections/03_the-escalation/03_the_escalation.ipynb`, which reads the cost lines and bid summary produced by the second. Outside Google Colab, the notebooks read the data from the repository folders.
 
 The synthetic data use a fixed random seed and every public source is a dated snapshot, so each run gives the same results.
 
@@ -99,5 +120,7 @@ The WBS, the cost types, the quantities and most unit rates were built for this 
 | Federal Transit Administration, Capital Cost Database | `fta_capital_cost_database_2026-12-01.csv` | 1 December 2026 |
 | Statistics Canada, consumer price index | `statcan_series_2026-11-17.csv.gz` | 17 November 2026 |
 | Statistics Canada, building construction price index | `statcan_bcpi_2026-12-01.csv.gz` | 1 December 2026 |
+| Statistics Canada, retail prices of diesel and gasoline (Montréal), industrial product price index (IPPI P63) and consumer price index (Montréal), tables 18-10-0001-01, 18-10-0266-01 and 18-10-0004-01 | `project0_master_dataset_2026-11-17.parquet` | 17 November 2026 |
+| Commission de la construction du Québec, collective agreement for civil engineering and roads, 2025 to 2029 | Constants in the notebook of The Escalation | Increases of April 2027 and April 2028 |
 
 The data sources of the later mini projects are listed here as each one is published.
