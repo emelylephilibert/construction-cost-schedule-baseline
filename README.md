@@ -45,7 +45,7 @@ The cost structure of the bid: every cost in the estimate, and later every purch
 
 - `01_the_cost_structure.ipynb`: the notebook, with the checks and the code list.
 - `01_the_cost_structure.xlsx`: the workbook, with the project brief, the WBS and its dictionary, the cost types, the cost code list and the glossary. The summary counts, the parent check and the cost code names are formulas, so they update if the structure changes.
-- `01_the_cost_structure.pdf`: the Cost Coding Structure and Control Account Plan (CCS-01, revision 1), the controlled document that governs coding, control accounts and responsibilities.
+- `01_the_cost_structure_CCS-01.pdf`: the Cost Coding Structure and Control Account Plan (CCS-01, revision 1), the controlled document that governs coding, control accounts and responsibilities.
 
 ## 2. The Estimate
 
@@ -62,7 +62,7 @@ The Class 3 bid estimate, priced bottom-up on the cost codes of The Cost Structu
 
 - `02_the_estimate.ipynb`: the notebook, from the takeoff to the bid, the benchmark and the baseline budget.
 - `02_the_estimate.xlsx`: the workbook, with the assumptions, labour rates, crews, productivity, unit rates, takeoff, estimate lines, indirects, bid summary, baseline budget, benchmark and glossary. The estimate is built with formulas, so changing an assumption, such as design growth, updates the quantities, the lines and the bid.
-- `02_the_estimate.pdf`: the Basis of Estimate (BOE-01, revision 0), the controlled document that records the scope, methods, assumptions, exclusions and benchmark of the bid.
+- `02_the_estimate_BOE-01.pdf`: the Basis of Estimate (BOE-01, revision 0), the controlled document that records the scope, methods, assumptions, exclusions and benchmark of the bid.
 
 ## 3. The Escalation
 
@@ -91,11 +91,11 @@ The escalation allowance of the bid: how much the estimate in September 2026 dol
       01_the-cost-structure/
         01_the_cost_structure.ipynb
         01_the_cost_structure.xlsx
-        01_the_cost_structure.pdf
+        01_the_cost_structure_CCS-01.pdf
       02_the-estimate/
         02_the_estimate.ipynb
         02_the_estimate.xlsx
-        02_the_estimate.pdf
+        02_the_estimate_BOE-01.pdf
       03_the-escalation/
         03_the_escalation.ipynb
         03_the_escalation.xlsx
