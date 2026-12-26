@@ -1,0 +1,271 @@
+id,name,area,wbs,calendar,kind,duration,team,early_start,early_finish,late_start,late_finish,total_float,free_float,critical,hours_EXC,hours_FRM,hours_REB,hours_CON,hours_GIR,hours_CRN,snet,cost_base
+M000,Notice to proceed,Milestones,0,Office,Milestone,0,,2027-01-04,2027-01-04,2027-01-21,2027-01-21,13,0,False,0.0,0.0,0.0,0.0,0.0,0.0,2027-01-04,0.0
+D-DP1,Design DP1: Utilities and guideway foundations,Design,1.1,Office,Task,45,,2027-01-04,2027-03-05,2027-01-21,2027-03-24,13,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,533649.28
+D-DP1-R,Owner review DP1,Design,1.1,Office,Task,15,,2027-03-08,2027-03-30,2027-04-19,2027-05-07,28,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+M-DP1,DP1 issued for construction,Milestones,1.1,Office,Milestone,0,,2027-03-31,2027-03-31,2027-05-10,2027-05-10,28,28,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+D-DP2,Design DP2: Guideway substructure and superstructure,Design,1.1,Office,Task,70,,2027-02-01,2027-05-11,2027-09-28,2028-01-05,165,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,830121.1
+D-DP2-R,Owner review DP2,Design,1.1,Office,Task,15,,2027-05-12,2027-06-02,2028-01-06,2028-01-26,165,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+M-DP2,DP2 issued for construction,Milestones,1.1,Office,Milestone,0,,2027-06-03,2027-06-03,2028-01-27,2028-01-27,165,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+D-DP3,Design DP3: Station structure,Design,1.1,Office,Task,80,,2027-01-04,2027-04-27,2027-05-05,2027-08-27,85,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,948709.83
+D-DP3-R,Owner review DP3,Design,1.1,Office,Task,15,,2027-04-28,2027-05-18,2027-08-30,2027-09-20,85,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+M-DP3,DP3 issued for construction,Milestones,1.1,Office,Milestone,0,,2027-05-19,2027-05-19,2027-09-21,2027-09-21,85,85,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+D-DP4,Design DP4: Station architecture and systems,Design,1.1,Office,Task,140,,2027-03-01,2027-09-20,2028-01-13,2028-08-02,220,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,1660242.2
+D-DP4-R,Owner review DP4,Design,1.1,Office,Task,20,,2027-09-21,2027-10-19,2028-08-03,2028-08-30,220,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+M-DP4,DP4 issued for construction,Milestones,1.1,Office,Milestone,0,,2027-10-20,2027-10-20,2028-08-31,2028-08-31,220,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+P-UTIL,Utility owner approvals,Procurement,2.1,Office,Task,50,,2027-02-08,2027-04-20,2027-02-25,2027-05-07,13,13,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+P-PERMIT,Traffic management plan and street occupancy permits,Procurement,6.3,Office,Task,40,,2027-01-04,2027-02-26,2027-02-25,2027-04-23,38,38,False,0.0,0.0,0.0,0.0,0.0,0.0,,331060.2
+P-GIR-SD,Girder shop drawings and approval,Procurement,3.1.3,Office,Task,30,,2027-06-03,2027-07-16,2028-01-27,2028-03-08,165,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+P-GIR-YARD,Casting yard set-up and first girders,Procurement,3.1.3,Office,Task,40,,2027-07-19,2027-09-13,2028-03-09,2028-05-05,165,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+P-GIR-A,"Girder fabrication, segment A (40 girders)",Procurement,3.1.3,Office,Task,50,,2027-09-14,2027-11-24,2028-05-08,2028-07-19,165,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,3800000.0
+P-GIR-B,"Girder fabrication, segment B (40 girders)",Procurement,3.2.3,Office,Task,50,,2027-11-25,2028-02-02,2028-10-05,2028-12-15,219,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,3800000.0
+P-GIR-C,"Girder fabrication, segment C (40 girders)",Procurement,3.3.3,Office,Task,50,,2028-02-03,2028-04-12,2029-02-13,2029-04-25,258,111,False,0.0,0.0,0.0,0.0,0.0,0.0,,3800000.0
+P-VC-SUB,Escalator and elevator submittals and approval,Procurement,4.4.1,Office,Task,25,,2027-10-20,2027-11-24,2028-08-31,2028-10-05,220,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+P-VC-FAB,Escalator and elevator manufacture and delivery,Procurement,4.4.1,Office,Task,180,,2027-11-25,2028-08-09,2028-10-06,2029-06-26,220,113,False,0.0,0.0,0.0,0.0,0.0,0.0,,2590000.0
+M-ACCESS,Site access to the corridor,Milestones,0,Outdoor,Milestone,0,,2027-04-01,2027-04-01,2027-04-01,2027-04-01,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,2027-04-01,0.0
+S-MOB,Mobilization,Site,6.1,Outdoor,Task,15,,2027-04-01,2027-04-22,2027-04-01,2027-04-22,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,375000.0
+S-TM,Traffic management set-up,Site,6.3,Outdoor,Task,10,,2027-04-26,2027-05-07,2027-04-26,2027-05-07,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,400000.0
+U-A,"Utilities relocation, segment A",Utilities,2.1,Outdoor,Task,78,,2027-05-10,2027-09-20,2027-11-22,2028-04-06,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,2033333.33
+U-B,"Utilities relocation, segment B",Utilities,2.1,Outdoor,Task,78,,2027-09-21,2028-02-07,2028-04-10,2028-08-23,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,2033333.33
+U-C,"Utilities relocation, segment C and station area",Utilities,2.1,Outdoor,Task,78,,2027-05-10,2027-09-20,2027-05-10,2027-09-20,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,2033333.33
+G-PL-P01,"Piles P01 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-09-21,2027-09-27,2028-05-17,2028-05-24,140,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,90750.0
+G-PC-P01,Pile cap P01,Guideway,3.1.1,Outdoor,Task,8,Guideway foundations,2027-09-28,2027-10-07,2028-05-25,2028-06-05,140,0,False,30.68,8.52,28.13,11.72,0.0,0.0,,74171.32
+G-CO-P01,Column P01,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2027-10-12,2027-10-20,2028-06-07,2028-06-16,141,0,False,0.0,19.05,34.92,15.52,0.0,20.0,,76328.38
+G-PK-P01,Pier cap P01,Guideway,3.1.2,Outdoor,Task,7,Guideway pier caps,2027-10-21,2027-11-01,2028-06-19,2028-06-28,141,1,False,0.0,19.77,28.79,11.52,0.0,20.0,,71701.1
+G-PL-P02,"Piles P02 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-09-28,2027-10-04,2028-05-30,2028-06-05,143,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,91740.0
+G-PC-P02,Pile cap P02,Guideway,3.1.1,Outdoor,Task,8,Guideway foundations,2027-10-12,2027-10-21,2028-06-06,2028-06-16,140,0,False,27.61,7.67,25.31,10.55,0.0,0.0,,74171.32
+G-CO-P02,Column P02,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2027-10-22,2027-11-02,2028-06-19,2028-06-28,140,0,False,0.0,18.37,33.68,14.97,0.0,20.0,,81164.55
+G-PK-P02,Pier cap P02,Guideway,3.1.2,Outdoor,Task,6,Guideway pier caps,2027-11-03,2027-11-11,2028-06-29,2028-07-07,140,0,False,0.0,17.8,25.91,10.36,0.0,20.0,,71701.1
+G-PL-P03,"Piles P03 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-10-05,2027-10-13,2028-06-08,2028-06-14,145,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,86240.0
+G-PC-P03,Pile cap P03,Guideway,3.1.1,Outdoor,Task,7,Guideway foundations,2027-10-22,2027-11-02,2028-06-26,2028-07-05,144,0,False,25.96,7.21,23.8,9.92,0.0,0.0,,74171.32
+G-CO-P03,Column P03,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2027-11-03,2027-11-15,2028-07-06,2028-07-17,144,0,False,0.0,16.78,30.76,13.67,0.0,20.0,,79091.9
+G-PK-P03,Pier cap P03,Guideway,3.1.2,Outdoor,Task,6,Guideway pier caps,2027-11-16,2027-11-24,2028-07-18,2028-08-08,144,0,False,0.0,16.73,24.36,9.74,0.0,20.0,,71701.1
+G-PL-P04,"Piles P04 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-10-14,2027-10-20,2028-06-16,2028-06-22,145,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,88000.0
+G-PC-P04,Pile cap P04,Guideway,3.1.1,Outdoor,Task,7,Guideway foundations,2027-11-03,2027-11-15,2028-07-14,2028-08-07,149,0,False,24.85,6.9,22.78,9.49,0.0,0.0,,74171.32
+G-CO-P04,Column P04,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2027-11-16,2027-11-25,2028-08-08,2028-08-16,149,0,False,0.0,18.26,33.48,14.88,0.0,20.0,,88764.24
+G-PK-P04,Pier cap P04,Guideway,3.1.2,Outdoor,Task,5,Guideway pier caps,2027-11-26,2027-12-02,2028-08-17,2028-08-24,149,0,False,0.0,16.02,23.32,9.33,0.0,20.0,,71701.1
+G-PL-P05,"Piles P05 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-10-21,2027-10-28,2028-06-26,2028-07-03,145,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,88440.0
+G-PC-P05,Pile cap P05,Guideway,3.1.1,Outdoor,Task,7,Guideway foundations,2027-11-16,2027-11-25,2028-08-10,2028-08-21,151,0,False,24.02,6.67,22.02,9.18,0.0,0.0,,74171.32
+G-CO-P05,Column P05,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2027-11-26,2027-12-07,2028-08-22,2028-08-30,151,0,False,0.0,17.81,32.65,14.51,0.0,20.0,,89455.12
+G-PK-P05,Pier cap P05,Guideway,3.1.2,Outdoor,Task,5,Guideway pier caps,2027-12-08,2027-12-15,2028-08-31,2028-09-07,151,0,False,0.0,15.48,22.54,9.02,0.0,20.0,,71701.1
+G-PL-P06,"Piles P06 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-10-29,2027-11-04,2028-07-04,2028-07-10,145,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,87010.0
+G-PC-P06,Pile cap P06,Guideway,3.1.1,Outdoor,Task,7,Guideway foundations,2027-11-26,2027-12-07,2028-08-24,2028-09-01,153,0,False,23.37,6.49,21.42,8.92,0.0,0.0,,74171.32
+G-CO-P06,Column P06,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2027-12-08,2027-12-17,2028-09-05,2028-09-13,153,0,False,0.0,17.17,31.48,13.99,0.0,20.0,,88764.24
+G-PK-P06,Pier cap P06,Guideway,3.1.2,Outdoor,Task,5,Guideway pier caps,2028-01-03,2028-01-10,2028-09-14,2028-09-20,153,0,False,0.0,15.06,21.93,8.77,0.0,20.0,,71701.1
+G-PL-P07,"Piles P07 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-11-05,2027-11-15,2028-07-11,2028-07-18,145,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,86570.0
+G-PC-P07,Pile cap P07,Guideway,3.1.1,Outdoor,Task,6,Guideway foundations,2027-12-08,2027-12-16,2028-09-07,2028-09-14,155,0,False,22.83,6.34,20.92,8.72,0.0,0.0,,74171.32
+G-CO-P07,Column P07,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2028-01-03,2028-01-12,2028-09-15,2028-09-25,154,0,False,0.0,17.06,31.28,13.9,0.0,20.0,,90146.0
+G-PK-P07,Pier cap P07,Guideway,3.1.2,Outdoor,Task,5,Guideway pier caps,2028-01-13,2028-01-20,2028-09-26,2028-10-02,154,0,False,0.0,14.71,21.42,8.57,0.0,20.0,,71701.1
+G-PL-P08,"Piles P08 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-11-16,2027-11-22,2028-07-19,2028-08-08,145,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,88660.0
+G-PC-P08,Pile cap P08,Guideway,3.1.1,Outdoor,Task,6,Guideway foundations,2027-12-17,2028-01-10,2028-09-19,2028-09-26,157,0,False,22.37,6.21,20.5,8.54,0.0,0.0,,74171.32
+G-CO-P08,Column P08,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2028-01-13,2028-01-24,2028-09-27,2028-10-05,155,0,False,0.0,17.0,31.17,13.85,0.0,20.0,,91527.76
+G-PK-P08,Pier cap P08,Guideway,3.1.2,Outdoor,Task,5,Guideway pier caps,2028-01-25,2028-02-01,2028-10-06,2028-10-16,155,0,False,0.0,14.42,20.99,8.4,0.0,20.0,,71701.1
+G-PL-P09,"Piles P09 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-11-24,2027-11-30,2028-08-09,2028-08-15,145,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,88220.0
+G-PC-P09,Pile cap P09,Guideway,3.1.1,Outdoor,Task,6,Guideway foundations,2028-01-11,2028-01-19,2028-09-29,2028-10-06,159,0,False,21.97,6.1,20.14,8.39,0.0,0.0,,74171.32
+G-CO-P09,Column P09,Guideway,3.1.2,Outdoor,Task,7,Guideway columns,2028-01-25,2028-02-03,2028-10-11,2028-10-19,156,0,False,0.0,16.56,30.37,13.5,0.0,20.0,,90836.88
+G-PK-P09,Pier cap P09,Guideway,3.1.2,Outdoor,Task,5,Guideway pier caps,2028-02-07,2028-02-11,2028-10-20,2028-10-27,156,0,False,0.0,14.16,20.62,8.25,0.0,20.0,,71701.1
+G-PL-P10,"Piles P10 (4 piles, zone A)",Guideway,3.1.1,Outdoor,Task,5,Piling rig 1,2027-12-01,2027-12-08,2028-08-16,2028-08-23,145,17,False,0.0,0.0,0.0,0.0,0.0,0.0,,87890.0
+G-PC-P10,Pile cap P10,Guideway,3.1.1,Outdoor,Task,6,Guideway foundations,2028-01-20,2028-01-28,2028-10-12,2028-10-19,160,4,False,21.62,6.01,19.82,8.26,0.0,0.0,,74171.32
+G-CO-P10,Column P10,Guideway,3.1.2,Outdoor,Task,6,Guideway columns,2028-02-07,2028-02-14,2028-10-25,2028-11-01,158,0,False,0.0,16.16,29.63,13.17,0.0,20.0,,90146.0
+G-PK-P10,Pier cap P10,Guideway,3.1.2,Outdoor,Task,5,Guideway pier caps,2028-02-16,2028-02-22,2028-11-02,2028-11-09,158,0,False,0.0,13.93,20.29,8.12,0.0,20.0,,71701.1
+G-PL-P11,"Piles P11 (4 piles, zone A)",Guideway,3.2.1,Outdoor,Task,5,Piling rig 1,2028-02-08,2028-02-14,2028-08-24,2028-08-30,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,92620.0
+G-PC-P11,Pile cap P11,Guideway,3.2.1,Outdoor,Task,6,Guideway foundations,2028-02-16,2028-02-23,2028-10-20,2028-10-30,150,0,False,21.31,5.92,19.53,8.14,0.0,0.0,,73124.22
+G-CO-P11,Column P11,Guideway,3.2.2,Outdoor,Task,6,Guideway columns,2028-02-25,2028-03-03,2028-11-06,2028-11-15,154,0,False,0.0,16.07,29.45,13.09,0.0,20.0,,90836.83
+G-PK-P11,Pier cap P11,Guideway,3.2.2,Outdoor,Task,5,Guideway pier caps,2028-03-06,2028-03-13,2028-11-16,2028-11-22,154,0,False,0.0,13.73,20.0,8.0,0.0,20.0,,71544.96
+G-PL-P12,"Piles P12 (4 piles, zone A)",Guideway,3.2.1,Outdoor,Task,5,Piling rig 1,2028-02-16,2028-02-22,2028-08-31,2028-09-07,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,86900.0
+G-PC-P12,Pile cap P12,Guideway,3.2.1,Outdoor,Task,6,Guideway foundations,2028-02-25,2028-03-03,2028-10-31,2028-11-07,150,0,False,21.03,5.84,19.28,8.03,0.0,0.0,,73124.22
+G-CO-P12,Column P12,Guideway,3.2.2,Outdoor,Task,6,Guideway columns,2028-03-06,2028-03-14,2028-11-20,2028-11-28,156,0,False,0.0,15.45,28.33,12.59,0.0,20.0,,88764.19
+G-PK-P12,Pier cap P12,Guideway,3.2.2,Outdoor,Task,5,Guideway pier caps,2028-03-15,2028-03-21,2028-11-29,2028-12-05,156,0,False,0.0,13.55,19.73,7.89,0.0,20.0,,71544.96
+G-PL-P13,"Piles P13 (6 piles, zone B)",Guideway,3.2.1,Outdoor,Task,10,Piling rig 1,2028-02-23,2028-03-09,2028-09-08,2028-09-21,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,190410.0
+G-PC-P13,Pile cap P13,Guideway,3.2.1,Outdoor,Task,8,Guideway foundations,2028-03-10,2028-03-21,2028-11-09,2028-11-21,147,0,False,27.85,7.21,28.57,11.9,0.0,0.0,,128749.42
+G-CO-P13,Column P13,Guideway,3.2.2,Outdoor,Task,6,Guideway columns,2028-03-22,2028-03-30,2028-12-01,2028-12-11,153,0,False,0.0,14.74,27.03,12.01,0.0,20.0,,86000.67
+G-PK-P13,Pier cap P13,Guideway,3.2.2,Outdoor,Task,5,Guideway pier caps,2028-03-31,2028-04-06,2028-12-12,2028-12-18,153,0,False,0.0,13.39,19.49,7.8,0.0,20.0,,71544.96
+G-PL-P14,"Piles P14 (6 piles, zone B)",Guideway,3.2.1,Outdoor,Task,11,Piling rig 1,2028-03-10,2028-03-27,2028-09-22,2028-10-06,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,204930.0
+G-PC-P14,Pile cap P14,Guideway,3.2.1,Outdoor,Task,8,Guideway foundations,2028-03-28,2028-04-06,2028-11-22,2028-12-04,144,0,False,27.53,7.13,28.25,11.77,0.0,0.0,,128749.42
+G-CO-P14,Column P14,Guideway,3.2.2,Outdoor,Task,6,Guideway columns,2028-04-10,2028-04-19,2028-12-13,2028-12-21,149,0,False,0.0,14.06,25.77,11.45,0.0,20.0,,83237.14
+G-PK-P14,Pier cap P14,Guideway,3.2.2,Outdoor,Task,5,Guideway pier caps,2028-04-20,2028-04-27,2028-12-22,2029-01-11,149,0,False,0.0,13.24,19.28,7.71,0.0,20.0,,71544.96
+G-PL-P15,"Piles P15 (6 piles, zone B)",Guideway,3.2.1,Outdoor,Task,11,Piling rig 1,2028-03-28,2028-04-12,2028-10-11,2028-10-26,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,203060.0
+G-PC-P15,Pile cap P15,Guideway,3.2.1,Outdoor,Task,8,Guideway foundations,2028-04-13,2028-04-27,2028-12-05,2028-12-15,141,0,False,27.25,7.06,27.95,11.65,0.0,0.0,,128749.42
+G-CO-P15,Column P15,Guideway,3.2.2,Outdoor,Task,5,Guideway columns,2028-04-28,2028-05-04,2029-01-10,2029-01-17,147,0,False,0.0,13.52,24.79,11.02,0.0,20.0,,81164.5
+G-PK-P15,Pier cap P15,Guideway,3.2.2,Outdoor,Task,4,Guideway pier caps,2028-05-05,2028-05-10,2029-01-18,2029-01-23,147,0,False,0.0,13.1,19.08,7.63,0.0,20.0,,71544.96
+G-PL-P16,"Piles P16 (6 piles, zone B)",Guideway,3.2.1,Outdoor,Task,11,Piling rig 1,2028-04-13,2028-05-02,2028-10-27,2028-11-14,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,200090.0
+G-PC-P16,Pile cap P16,Guideway,3.2.1,Outdoor,Task,8,Guideway foundations,2028-05-03,2028-05-12,2028-12-18,2029-01-11,138,0,False,26.98,6.99,27.68,11.53,0.0,0.0,,128749.42
+G-CO-P16,Column P16,Guideway,3.2.2,Outdoor,Task,5,Guideway columns,2028-05-15,2028-05-23,2029-01-22,2029-01-29,143,0,False,0.0,12.5,22.91,10.18,0.0,20.0,,76328.34
+G-PK-P16,Pier cap P16,Guideway,3.2.2,Outdoor,Task,4,Guideway pier caps,2028-05-24,2028-05-29,2029-01-30,2029-02-02,143,0,False,0.0,12.97,18.89,7.56,0.0,20.0,,71544.96
+G-PL-P17,"Piles P17 (6 piles, zone B)",Guideway,3.2.1,Outdoor,Task,11,Piling rig 1,2028-05-03,2028-05-18,2028-11-15,2028-11-30,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,200090.0
+G-PC-P17,Pile cap P17,Guideway,3.2.1,Outdoor,Task,8,Guideway foundations,2028-05-19,2028-05-31,2029-01-15,2029-01-24,135,0,False,26.73,6.93,27.43,11.43,0.0,0.0,,128749.42
+G-CO-P17,Column P17,Guideway,3.2.2,Outdoor,Task,5,Guideway columns,2028-06-01,2028-06-07,2029-02-01,2029-02-08,139,0,False,0.0,12.0,22.01,9.78,0.0,20.0,,74255.7
+G-PK-P17,Pier cap P17,Guideway,3.2.2,Outdoor,Task,4,Guideway pier caps,2028-06-08,2028-06-13,2029-02-09,2029-02-14,139,0,False,0.0,12.86,18.72,7.49,0.0,20.0,,71544.96
+G-PL-P18,"Piles P18 (6 piles, zone B)",Guideway,3.2.1,Outdoor,Task,10,Piling rig 1,2028-05-19,2028-06-02,2028-12-01,2028-12-15,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,193930.0
+G-PC-P18,Pile cap P18,Guideway,3.2.1,Outdoor,Task,8,Guideway foundations,2028-06-05,2028-06-14,2029-01-26,2029-02-07,133,0,False,26.5,6.87,27.19,11.33,0.0,0.0,,128749.42
+G-CO-P18,Column P18,Guideway,3.2.2,Outdoor,Task,5,Guideway columns,2028-06-16,2028-06-22,2029-02-13,2029-02-20,136,0,False,0.0,11.78,21.59,9.59,0.0,20.0,,73564.82
+G-PK-P18,Pier cap P18,Guideway,3.2.2,Outdoor,Task,4,Guideway pier caps,2028-06-26,2028-06-29,2029-02-21,2029-02-27,136,0,False,0.0,12.74,18.55,7.42,0.0,20.0,,71544.96
+G-PL-P19,"Piles P19 (6 piles, zone B)",Guideway,3.2.1,Outdoor,Task,10,Piling rig 1,2028-06-05,2028-06-19,2028-12-18,2029-01-16,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,191950.0
+G-PC-P19,Pile cap P19,Guideway,3.2.1,Outdoor,Task,8,Guideway foundations,2028-06-20,2028-07-03,2029-02-08,2029-02-20,131,0,False,26.28,6.81,26.97,11.24,0.0,0.0,,128749.42
+G-CO-P19,Column P19,Guideway,3.2.2,Outdoor,Task,4,Guideway columns,2028-07-04,2028-07-07,2029-02-27,2029-03-02,134,0,False,0.0,10.93,20.04,8.91,0.0,20.0,,69419.53
+G-PK-P19,Pier cap P19,Guideway,3.2.2,Outdoor,Task,4,Guideway pier caps,2028-07-10,2028-07-14,2029-03-05,2029-03-09,134,0,False,0.0,12.64,18.4,7.36,0.0,20.0,,71544.96
+G-PL-P20,"Piles P20 (6 piles, zone B)",Guideway,3.2.1,Outdoor,Task,10,Piling rig 1,2028-06-20,2028-07-05,2029-01-17,2029-01-31,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,195690.0
+G-PC-P20,Pile cap P20,Guideway,3.2.1,Outdoor,Task,8,Guideway foundations,2028-07-06,2028-07-18,2029-02-21,2029-03-05,129,0,False,26.08,6.76,26.76,11.15,0.0,0.0,,128749.42
+G-CO-P20,Column P20,Guideway,3.2.2,Outdoor,Task,4,Guideway columns,2028-07-19,2028-08-07,2029-03-09,2029-03-14,131,0,False,0.0,9.99,18.31,8.14,0.0,20.0,,64583.37
+G-PK-P20,Pier cap P20,Guideway,3.2.2,Outdoor,Task,4,Guideway pier caps,2028-08-08,2028-08-11,2029-03-15,2029-03-20,131,0,False,0.0,12.54,18.26,7.3,0.0,20.0,,71544.96
+G-PL-P21,"Piles P21 (6 piles, zone B)",Guideway,3.3.1,Outdoor,Task,11,Piling rig 1,2028-07-06,2028-07-21,2029-02-01,2029-02-19,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,206250.0
+G-PC-P21,Pile cap P21,Guideway,3.3.1,Outdoor,Task,8,Guideway foundations,2028-08-07,2028-08-16,2029-03-06,2029-03-16,126,0,False,25.89,6.71,26.56,11.07,0.0,0.0,,129662.1
+G-CO-P21,Column P21,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-08-17,2028-08-23,2029-03-20,2029-03-26,127,0,False,0.0,9.91,18.17,8.08,0.0,20.0,,64559.41
+G-PK-P21,Pier cap P21,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-08-24,2028-08-29,2029-03-27,2029-04-03,127,0,False,0.0,12.45,18.12,7.25,0.0,20.0,,71328.57
+G-PL-P22,"Piles P22 (6 piles, zone B)",Guideway,3.3.1,Outdoor,Task,11,Piling rig 1,2028-08-07,2028-08-22,2029-02-20,2029-03-07,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,202400.0
+G-PC-P22,Pile cap P22,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-08-23,2028-08-31,2029-03-19,2029-03-28,123,0,False,25.71,6.66,26.37,10.99,0.0,0.0,,129662.1
+G-CO-P22,Column P22,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-09-01,2028-09-07,2029-04-03,2029-04-06,124,0,False,0.0,10.08,18.49,8.22,0.0,20.0,,65940.58
+G-PK-P22,Pier cap P22,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-09-08,2028-09-13,2029-04-09,2029-04-13,124,0,False,0.0,12.36,18.0,7.2,0.0,20.0,,71328.57
+G-PL-P23,"Piles P23 (6 piles, zone B)",Guideway,3.3.1,Outdoor,Task,11,Piling rig 1,2028-08-23,2028-09-07,2029-03-09,2029-03-26,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,198770.0
+G-PC-P23,Pile cap P23,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-09-08,2028-09-18,2029-03-29,2029-04-11,119,0,False,25.53,6.61,26.19,10.91,0.0,0.0,,129662.1
+G-CO-P23,Column P23,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-09-19,2028-09-22,2029-04-13,2029-04-18,120,0,False,0.0,9.65,17.7,7.87,0.0,20.0,,63868.83
+G-PK-P23,Pier cap P23,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-09-25,2028-09-28,2029-04-19,2029-04-25,120,0,False,0.0,12.28,17.88,7.15,0.0,20.0,,71328.57
+G-PL-P24,"Piles P24 (4 piles, zone C)",Guideway,3.3.1,Outdoor,Task,7,Piling rig 1,2028-09-08,2028-09-18,2029-03-27,2029-04-06,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,76670.0
+G-PC-P24,Pile cap P24,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-09-19,2028-09-27,2029-04-12,2029-04-20,119,0,False,39.08,5.26,17.35,7.23,0.0,0.0,,84975.3
+G-CO-P24,Column P24,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-09-28,2028-10-03,2029-04-25,2029-04-30,120,0,False,0.0,9.59,17.59,7.82,0.0,20.0,,63868.83
+G-PK-P24,Pier cap P24,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-10-04,2028-10-11,2029-05-01,2029-05-04,120,0,False,0.0,12.2,17.76,7.1,0.0,20.0,,71328.57
+G-PL-P25,"Piles P25 (4 piles, zone C)",Guideway,3.3.1,Outdoor,Task,8,Piling rig 1,2028-09-19,2028-09-28,2029-04-09,2029-04-19,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,81940.0
+G-PC-P25,Pile cap P25,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-09-29,2028-10-11,2029-04-23,2029-05-02,118,0,False,38.84,5.23,17.24,7.18,0.0,0.0,,84975.3
+G-CO-P25,Column P25,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-10-12,2028-10-17,2029-05-04,2029-05-09,119,0,False,0.0,9.89,18.13,8.06,0.0,20.0,,65940.58
+G-PK-P25,Pier cap P25,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-10-18,2028-10-23,2029-05-10,2029-05-15,119,0,False,0.0,12.12,17.65,7.06,0.0,20.0,,71328.57
+G-PL-P26,"Piles P26 (4 piles, zone C)",Guideway,3.3.1,Outdoor,Task,7,Piling rig 1,2028-09-29,2028-10-11,2029-04-20,2029-05-01,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,80920.0
+G-PC-P26,Pile cap P26,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-10-12,2028-10-20,2029-05-03,2029-05-11,118,0,False,38.61,5.19,17.14,7.14,0.0,0.0,,84975.3
+G-CO-P26,Column P26,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-10-23,2028-10-27,2029-05-15,2029-05-22,119,0,False,0.0,10.42,19.11,8.49,0.0,20.0,,69393.51
+G-PK-P26,Pier cap P26,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-10-30,2028-11-02,2029-05-23,2029-05-28,119,0,False,0.0,12.05,17.55,7.02,0.0,20.0,,71328.57
+G-PL-P27,"Piles P27 (4 piles, zone C)",Guideway,3.3.1,Outdoor,Task,7,Piling rig 1,2028-10-12,2028-10-20,2029-05-02,2029-05-10,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,81090.0
+G-PC-P27,Pile cap P27,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-10-23,2028-11-01,2029-05-14,2029-05-24,118,0,False,38.39,5.16,17.04,7.1,0.0,0.0,,84975.3
+G-CO-P27,Column P27,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-11-02,2028-11-07,2029-05-28,2029-05-31,119,0,False,0.0,9.78,17.92,7.97,0.0,20.0,,65940.58
+G-PK-P27,Pier cap P27,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-11-09,2028-11-15,2029-06-01,2029-06-06,119,0,False,0.0,11.98,17.44,6.98,0.0,20.0,,71328.57
+G-PL-P28,"Piles P28 (4 piles, zone C)",Guideway,3.3.1,Outdoor,Task,7,Piling rig 1,2028-10-23,2028-11-01,2029-05-11,2029-05-23,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,81090.0
+G-PC-P28,Pile cap P28,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-11-02,2028-11-14,2029-05-25,2029-06-04,118,0,False,38.18,5.14,16.95,7.06,0.0,0.0,,84975.3
+G-CO-P28,Column P28,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-11-15,2028-11-20,2029-06-06,2029-06-11,119,0,False,0.0,10.78,19.76,8.78,0.0,20.0,,72155.85
+G-PK-P28,Pier cap P28,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-11-21,2028-11-27,2029-06-12,2029-06-18,119,0,False,0.0,11.92,17.35,6.94,0.0,20.0,,71328.57
+G-PL-P29,"Piles P29 (4 piles, zone C)",Guideway,3.3.1,Outdoor,Task,7,Piling rig 1,2028-11-02,2028-11-14,2029-05-24,2029-06-01,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,78200.0
+G-PC-P29,Pile cap P29,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-11-15,2028-11-24,2029-06-05,2029-06-13,118,0,False,37.97,5.11,16.86,7.02,0.0,0.0,,84975.3
+G-CO-P29,Column P29,Guideway,3.3.2,Outdoor,Task,4,Guideway columns,2028-11-27,2028-11-30,2029-06-18,2029-06-21,119,0,False,0.0,10.25,18.8,8.35,0.0,20.0,,69393.51
+G-PK-P29,Pier cap P29,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-12-01,2028-12-06,2029-06-22,2029-06-28,119,0,False,0.0,11.85,17.26,6.9,0.0,20.0,,71328.57
+G-PL-P30,"Piles P30 (4 piles, zone C)",Guideway,3.3.1,Outdoor,Task,7,Piling rig 1,2028-11-15,2028-11-24,2029-06-04,2029-06-12,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,79900.0
+G-PC-P30,Pile cap P30,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-11-27,2028-12-05,2029-06-14,2029-06-26,118,0,False,37.78,5.08,16.77,6.99,0.0,0.0,,84975.3
+G-CO-P30,Column P30,Guideway,3.3.2,Outdoor,Task,5,Guideway columns,2028-12-06,2028-12-13,2029-06-27,2029-07-04,118,0,False,0.0,11.13,20.4,9.07,0.0,20.0,,74918.18
+G-PK-P30,Pier cap P30,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2028-12-14,2028-12-20,2029-07-05,2029-07-10,118,0,False,0.0,11.79,17.17,6.87,0.0,20.0,,71328.57
+G-PL-P31,"Piles P31 (4 piles, zone C)",Guideway,3.3.1,Outdoor,Task,8,Piling rig 1,2028-11-27,2028-12-06,2029-06-13,2029-06-26,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,84830.0
+G-PC-P31,Pile cap P31,Guideway,3.3.1,Outdoor,Task,7,Guideway foundations,2028-12-08,2028-12-18,2029-06-27,2029-07-06,117,0,False,37.59,5.06,16.69,6.95,0.0,0.0,,84975.3
+G-CO-P31,Column P31,Guideway,3.3.2,Outdoor,Task,5,Guideway columns,2028-12-20,2029-01-09,2029-07-09,2029-07-16,117,0,False,0.0,11.07,20.3,9.02,0.0,20.0,,74918.18
+G-PK-P31,Pier cap P31,Guideway,3.3.2,Outdoor,Task,4,Guideway pier caps,2029-01-10,2029-01-16,2029-07-17,2029-07-20,117,0,False,0.0,11.73,17.08,6.83,0.0,20.0,,71328.57
+G-GE-S01,Girder erection S01 (P01 to P02),Guideway,3.1.3,Outdoor,Task,4,Girder erection,2027-11-25,2027-11-30,2028-07-20,2028-08-08,140,0,False,0.0,0.0,0.0,0.0,34.74,0.0,,57565.59
+G-DK-S01,Deck S01,Guideway,3.1.3,Outdoor,Task,11,Guideway deck,2027-12-01,2027-12-17,2028-08-09,2028-08-24,140,0,False,0.0,40.53,50.15,11.14,0.0,24.0,,146519.81
+G-BR-S01,Barriers and drainage S01,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-01-03,2028-01-05,2029-04-04,2029-04-06,270,7,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S02,Girder erection S02 (P02 to P03),Guideway,3.1.3,Outdoor,Task,4,Girder erection,2027-12-07,2027-12-10,2028-08-21,2028-08-24,144,2,False,0.0,0.0,0.0,0.0,31.26,0.0,,57565.59
+G-DK-S02,Deck S02,Guideway,3.1.3,Outdoor,Task,10,Guideway deck,2028-01-03,2028-01-18,2028-08-25,2028-09-08,140,0,False,0.0,36.47,45.14,10.03,0.0,24.0,,146519.81
+G-BR-S02,Barriers and drainage S02,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-01-19,2028-01-21,2029-04-09,2029-04-12,263,6,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S03,Girder erection S03 (P03 to P04),Guideway,3.1.3,Outdoor,Task,3,Girder erection,2027-12-16,2028-01-03,2028-09-06,2028-09-08,149,4,False,0.0,0.0,0.0,0.0,29.4,0.0,,57565.59
+G-DK-S03,Deck S03,Guideway,3.1.3,Outdoor,Task,9,Guideway deck,2028-01-19,2028-02-01,2028-09-11,2028-09-21,140,0,False,0.0,34.29,42.44,9.43,0.0,24.0,,146519.81
+G-BR-S03,Barriers and drainage S03,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-02-02,2028-02-07,2029-04-13,2029-04-17,257,6,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S04,Girder erection S04 (P04 to P05),Guideway,3.1.3,Outdoor,Task,3,Girder erection,2028-01-11,2028-01-13,2028-09-19,2028-09-21,151,4,False,0.0,0.0,0.0,0.0,28.14,0.0,,57565.59
+G-DK-S04,Deck S04,Guideway,3.1.3,Outdoor,Task,9,Guideway deck,2028-02-02,2028-02-16,2028-09-22,2028-10-04,140,0,False,0.0,32.83,40.62,9.03,0.0,24.0,,146519.81
+G-BR-S04,Barriers and drainage S04,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-02-17,2028-02-21,2029-04-18,2029-04-20,251,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S05,Girder erection S05 (P05 to P06),Guideway,3.1.3,Outdoor,Task,3,Girder erection,2028-01-21,2028-01-25,2028-10-02,2028-10-04,153,4,False,0.0,0.0,0.0,0.0,27.2,0.0,,57565.59
+G-DK-S05,Deck S05,Guideway,3.1.3,Outdoor,Task,8,Guideway deck,2028-02-17,2028-02-29,2028-10-05,2028-10-18,140,0,False,0.0,31.73,39.27,8.73,0.0,24.0,,146519.81
+G-BR-S05,Barriers and drainage S05,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-03-01,2028-03-03,2029-04-23,2029-04-26,246,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S06,Girder erection S06 (P06 to P07),Guideway,3.1.3,Outdoor,Task,3,Girder erection,2028-02-02,2028-02-07,2028-10-16,2028-10-18,154,4,False,0.0,0.0,0.0,0.0,26.46,0.0,,57565.59
+G-DK-S06,Deck S06,Guideway,3.1.3,Outdoor,Task,8,Guideway deck,2028-03-01,2028-03-13,2028-10-19,2028-10-31,140,0,False,0.0,30.86,38.2,8.49,0.0,24.0,,146519.81
+G-BR-S06,Barriers and drainage S06,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-03-14,2028-03-16,2029-04-27,2029-05-01,241,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S07,Girder erection S07 (P07 to P08),Guideway,3.1.3,Outdoor,Task,3,Girder erection,2028-02-14,2028-02-17,2028-10-27,2028-10-31,155,4,False,0.0,0.0,0.0,0.0,25.84,0.0,,57565.59
+G-DK-S07,Deck S07,Guideway,3.1.3,Outdoor,Task,8,Guideway deck,2028-03-14,2028-03-23,2028-11-01,2028-11-14,140,0,False,0.0,30.15,37.31,8.29,0.0,24.0,,146519.81
+G-BR-S07,Barriers and drainage S07,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-03-27,2028-03-29,2029-05-02,2029-05-04,236,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S08,Girder erection S08 (P08 to P09),Guideway,3.1.3,Outdoor,Task,3,Girder erection,2028-02-25,2028-02-29,2028-11-09,2028-11-14,156,3,False,0.0,0.0,0.0,0.0,25.32,0.0,,57565.59
+G-DK-S08,Deck S08,Guideway,3.1.3,Outdoor,Task,8,Guideway deck,2028-03-27,2028-04-05,2028-11-15,2028-11-27,140,0,False,0.0,29.54,36.56,8.12,0.0,24.0,,146519.81
+G-BR-S08,Barriers and drainage S08,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-04-06,2028-04-11,2029-05-07,2029-05-09,231,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S09,Girder erection S09 (P09 to P10),Guideway,3.1.3,Outdoor,Task,3,Girder erection,2028-03-06,2028-03-09,2028-11-22,2028-11-27,158,9,False,0.0,0.0,0.0,0.0,24.87,0.0,,57565.59
+G-DK-S09,Deck S09,Guideway,3.1.3,Outdoor,Task,8,Guideway deck,2028-04-06,2028-04-20,2028-11-28,2028-12-08,140,0,False,0.0,29.02,35.91,7.98,0.0,24.0,,146519.81
+G-BR-S09,Barriers and drainage S09,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-04-21,2028-04-26,2029-05-10,2029-05-14,226,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S10,Girder erection S10 (P10 to P11),Guideway,3.1.3,Outdoor,Task,3,Girder erection,2028-03-23,2028-03-28,2028-12-05,2028-12-08,154,3,False,0.0,0.0,0.0,0.0,24.48,0.0,,57565.59
+G-DK-S10,Deck S10,Guideway,3.1.3,Outdoor,Task,8,Guideway deck,2028-04-21,2028-05-03,2028-12-11,2028-12-21,140,0,False,0.0,28.56,35.34,7.85,0.0,24.0,,146519.81
+G-BR-S10,Barriers and drainage S10,Guideway,3.1.3,Outdoor,Task,3,Barrier subcontractor,2028-05-04,2028-05-08,2029-05-15,2029-05-18,221,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S11,Girder erection S11 (P11 to P12),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-04-03,2028-04-05,2028-12-18,2028-12-21,156,8,False,0.0,0.0,0.0,0.0,24.13,0.0,,57565.59
+G-DK-S11,Deck S11,Guideway,3.2.3,Outdoor,Task,8,Guideway deck,2028-05-04,2028-05-15,2028-12-22,2029-01-17,140,0,False,0.0,28.15,34.83,7.74,0.0,24.0,,149719.81
+G-BR-S11,Barriers and drainage S11,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-05-17,2028-05-19,2029-05-22,2029-05-24,216,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S12,Girder erection S12 (P12 to P13),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-04-21,2028-04-26,2029-01-15,2029-01-17,153,8,False,0.0,0.0,0.0,0.0,23.81,0.0,,57565.59
+G-DK-S12,Deck S12,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-05-17,2028-05-26,2029-01-18,2029-01-29,140,0,False,0.0,27.78,34.38,7.64,0.0,24.0,,149719.81
+G-BR-S12,Barriers and drainage S12,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-05-29,2028-05-31,2029-05-25,2029-05-29,212,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S13,Girder erection S13 (P13 to P14),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-05-09,2028-05-11,2029-01-24,2029-01-29,149,6,False,0.0,0.0,0.0,0.0,23.52,0.0,,57565.59
+G-DK-S13,Deck S13,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-05-29,2028-06-06,2029-01-30,2029-02-08,140,0,False,0.0,27.44,33.96,7.55,0.0,24.0,,149719.81
+G-BR-S13,Barriers and drainage S13,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-06-07,2028-06-09,2029-05-30,2029-06-01,208,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S14,Girder erection S14 (P14 to P15),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-05-24,2028-05-26,2029-02-05,2029-02-08,147,7,False,0.0,0.0,0.0,0.0,23.26,0.0,,57565.59
+G-DK-S14,Deck S14,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-06-07,2028-06-16,2029-02-09,2029-02-20,140,0,False,0.0,27.14,33.58,7.46,0.0,24.0,,149719.81
+G-BR-S14,Barriers and drainage S14,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-06-19,2028-06-21,2029-06-04,2029-06-06,204,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S15,Girder erection S15 (P15 to P16),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-06-08,2028-06-12,2029-02-16,2029-02-20,143,3,False,0.0,0.0,0.0,0.0,23.02,0.0,,57565.59
+G-DK-S15,Deck S15,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-06-19,2028-06-28,2029-02-21,2029-03-02,140,0,False,0.0,26.85,33.23,7.38,0.0,24.0,,149719.81
+G-BR-S15,Barriers and drainage S15,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-06-29,2028-07-04,2029-06-07,2029-06-11,200,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S16,Girder erection S16 (P16 to P17),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-06-27,2028-06-29,2029-02-28,2029-03-02,139,0,False,0.0,0.0,0.0,0.0,22.79,0.0,,57565.59
+G-DK-S16,Deck S16,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-07-03,2028-07-11,2029-03-05,2029-03-14,139,0,False,0.0,26.59,32.9,7.31,0.0,24.0,,149719.81
+G-BR-S16,Barriers and drainage S16,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-07-13,2028-07-17,2029-06-12,2029-06-14,195,7,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S17,Girder erection S17 (P17 to P18),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-07-13,2028-07-17,2029-03-12,2029-03-14,136,0,False,0.0,0.0,0.0,0.0,22.58,0.0,,57565.59
+G-DK-S17,Deck S17,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-07-18,2028-08-09,2029-03-15,2029-03-26,136,0,False,0.0,26.35,32.6,7.25,0.0,24.0,,149719.81
+G-BR-S17,Barriers and drainage S17,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-08-10,2028-08-14,2029-06-18,2029-06-20,188,6,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S18,Girder erection S18 (P18 to P19),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-08-09,2028-08-11,2029-03-21,2029-03-26,134,0,False,0.0,0.0,0.0,0.0,22.39,0.0,,57565.59
+G-DK-S18,Deck S18,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-08-14,2028-08-23,2029-03-27,2029-04-06,134,0,False,0.0,26.12,32.32,7.18,0.0,24.0,,149719.81
+G-BR-S18,Barriers and drainage S18,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-08-24,2028-08-28,2029-06-21,2029-06-26,182,7,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S19,Girder erection S19 (P19 to P20),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-08-24,2028-08-28,2029-04-04,2029-04-06,131,0,False,0.0,0.0,0.0,0.0,22.2,0.0,,57565.59
+G-DK-S19,Deck S19,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-08-29,2028-09-07,2029-04-09,2029-04-18,131,0,False,0.0,25.9,32.06,7.12,0.0,24.0,,149719.81
+G-BR-S19,Barriers and drainage S19,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-09-08,2028-09-12,2029-06-27,2029-06-29,175,8,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S20,Girder erection S20 (P20 to P21),Guideway,3.2.3,Outdoor,Task,3,Girder erection,2028-09-11,2028-09-13,2029-04-16,2029-04-18,127,0,False,0.0,0.0,0.0,0.0,22.03,0.0,,57565.59
+G-DK-S20,Deck S20,Guideway,3.2.3,Outdoor,Task,7,Guideway deck,2028-09-14,2028-09-22,2029-04-19,2029-04-30,127,0,False,0.0,25.7,31.81,7.07,0.0,24.0,,149719.81
+G-BR-S20,Barriers and drainage S20,Guideway,3.2.3,Outdoor,Task,3,Barrier subcontractor,2028-09-25,2028-09-27,2029-07-03,2029-07-05,167,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S21,Girder erection S21 (P21 to P22),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2028-09-25,2028-09-27,2029-04-26,2029-04-30,124,0,False,0.0,0.0,0.0,0.0,21.87,0.0,,57565.59
+G-DK-S21,Deck S21,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2028-09-28,2028-10-06,2029-05-01,2029-05-09,124,0,False,0.0,25.51,31.57,7.02,0.0,24.0,,147319.81
+G-BR-S21,Barriers and drainage S21,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2028-10-11,2028-10-13,2029-07-06,2029-07-10,160,8,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S22,Girder erection S22 (P22 to P23),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2028-10-12,2028-10-16,2029-05-07,2029-05-09,120,0,False,0.0,0.0,0.0,0.0,21.71,0.0,,57565.59
+G-DK-S22,Deck S22,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2028-10-17,2028-10-26,2029-05-10,2029-05-22,120,0,False,0.0,25.33,31.35,6.97,0.0,24.0,,147319.81
+G-BR-S22,Barriers and drainage S22,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2028-10-27,2028-10-31,2029-07-11,2029-07-16,152,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S23,Girder erection S23 (P23 to P24),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2028-10-23,2028-10-26,2029-05-17,2029-05-22,120,0,False,0.0,0.0,0.0,0.0,21.57,0.0,,57565.59
+G-DK-S23,Deck S23,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2028-10-27,2028-11-06,2029-05-23,2029-05-31,120,0,False,0.0,25.16,31.14,6.92,0.0,24.0,,147319.81
+G-BR-S23,Barriers and drainage S23,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2028-11-07,2028-11-13,2029-07-17,2029-07-19,148,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S24,Girder erection S24 (P24 to P25),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2028-11-03,2028-11-07,2029-05-29,2029-05-31,119,0,False,0.0,0.0,0.0,0.0,21.43,0.0,,57565.59
+G-DK-S24,Deck S24,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2028-11-09,2028-11-20,2029-06-01,2029-06-11,119,0,False,0.0,25.0,30.94,6.88,0.0,24.0,,147319.81
+G-BR-S24,Barriers and drainage S24,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2028-11-21,2028-11-24,2029-07-20,2029-08-07,143,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S25,Girder erection S25 (P25 to P26),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2028-11-16,2028-11-20,2029-06-07,2029-06-11,119,0,False,0.0,0.0,0.0,0.0,21.3,0.0,,57565.59
+G-DK-S25,Deck S25,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2028-11-21,2028-11-30,2029-06-12,2029-06-21,119,0,False,0.0,24.85,30.75,6.83,0.0,24.0,,147319.81
+G-BR-S25,Barriers and drainage S25,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2028-12-01,2028-12-05,2029-08-08,2029-08-10,139,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S26,Girder erection S26 (P26 to P27),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2028-11-28,2028-11-30,2029-06-19,2029-06-21,119,0,False,0.0,0.0,0.0,0.0,21.17,0.0,,57565.59
+G-DK-S26,Deck S26,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2028-12-01,2028-12-12,2029-06-22,2029-07-04,119,0,False,0.0,24.7,30.56,6.79,0.0,24.0,,147319.81
+G-BR-S26,Barriers and drainage S26,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2028-12-13,2028-12-15,2029-08-13,2029-08-15,135,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S27,Girder erection S27 (P27 to P28),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2028-12-08,2028-12-12,2029-06-29,2029-07-04,119,0,False,0.0,0.0,0.0,0.0,21.05,0.0,,57565.59
+G-DK-S27,Deck S27,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2028-12-13,2028-12-22,2029-07-05,2029-07-16,119,0,False,0.0,24.56,30.39,6.75,0.0,24.0,,147319.81
+G-BR-S27,Barriers and drainage S27,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2029-01-08,2029-01-10,2029-08-16,2029-08-21,131,4,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S28,Girder erection S28 (P28 to P29),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2028-12-20,2028-12-22,2029-07-11,2029-07-16,119,0,False,0.0,0.0,0.0,0.0,20.93,0.0,,57565.59
+G-DK-S28,Deck S28,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2029-01-08,2029-01-17,2029-07-17,2029-08-08,119,0,False,0.0,24.42,30.22,6.72,0.0,24.0,,147319.81
+G-BR-S28,Barriers and drainage S28,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2029-01-18,2029-01-22,2029-08-22,2029-08-24,127,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S29,Girder erection S29 (P29 to P30),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2029-01-16,2029-01-18,2029-08-06,2029-08-08,118,0,False,0.0,0.0,0.0,0.0,20.82,0.0,,57565.59
+G-DK-S29,Deck S29,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2029-01-19,2029-01-30,2029-08-09,2029-08-17,118,0,False,0.0,24.29,30.06,6.68,0.0,24.0,,147319.81
+G-BR-S29,Barriers and drainage S29,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2029-01-31,2029-02-02,2029-08-27,2029-08-29,122,5,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-GE-S30,Girder erection S30 (P30 to P31),Guideway,3.3.3,Outdoor,Task,3,Girder erection,2029-01-29,2029-01-31,2029-08-15,2029-08-17,117,0,False,0.0,0.0,0.0,0.0,20.71,0.0,,57565.59
+G-DK-S30,Deck S30,Guideway,3.3.3,Outdoor,Task,7,Guideway deck,2029-02-01,2029-02-12,2029-08-21,2029-08-29,117,0,False,0.0,24.17,29.91,6.65,0.0,24.0,,147319.81
+G-BR-S30,Barriers and drainage S30,Guideway,3.3.3,Outdoor,Task,3,Barrier subcontractor,2029-02-13,2029-02-16,2029-08-30,2029-09-04,117,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,56000.0
+G-INS,"Guideway survey, inspection and handover documents",Guideway,3.3.3,Outdoor,Task,10,,2029-02-19,2029-03-05,2030-01-25,2030-02-11,199,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+M-GW,Guideway structure complete,Milestones,3,Outdoor,Milestone,0,,2029-03-06,2029-03-06,2030-02-12,2030-02-12,199,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+ST-PL,Station piles (48 piles in rock),Station,4.1,Outdoor,Task,84,Piling rig 2,2027-09-21,2028-02-16,2027-09-21,2028-02-16,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,979200.0
+ST-PC,Station pile caps (12),Station,4.1,Outdoor,Task,55,Station structure,2028-02-17,2028-05-12,2028-02-17,2028-05-12,0,0,True,513.79,69.12,228.1,95.04,0.0,0.0,,1024884.44
+ST-S1,Station structure: columns and beams,Station,4.2,Outdoor,Task,30,Station structure,2028-05-15,2028-06-29,2028-05-15,2028-06-29,0,0,True,0.0,180.0,232.32,79.2,0.0,150.0,,800067.45
+ST-S2,Station structure: platform level slab and trackway,Station,4.2,Outdoor,Task,46,Station structure,2028-07-03,2028-09-21,2028-07-03,2028-09-21,0,0,True,0.0,300.0,387.2,132.0,0.0,250.0,,1333445.76
+M-TRK,Station trackway ready for the systems contractor,Milestones,4.2,Outdoor,Milestone,0,,2028-09-22,2028-09-22,2030-02-12,2030-02-12,293,94,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+ST-ROOF,Roof and canopy,Station,4.3.3,Outdoor,Task,50,,2028-09-22,2028-12-11,2028-09-22,2028-12-11,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,3500000.0
+ST-WALL,Walls and glazing,Station,4.3.3,Outdoor,Task,48,,2028-10-25,2029-01-22,2029-04-13,2029-06-26,97,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,2160000.0
+M-ENV,Station envelope closed,Milestones,4.3.3,Outdoor,Milestone,0,,2029-01-23,2029-01-23,2029-06-27,2029-06-27,97,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+ST-PLAT,Platforms,Station,4.3.1,Outdoor,Task,20,,2028-09-22,2028-10-23,2029-09-19,2029-10-18,211,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,520000.0
+ST-EDGE,Platform edge protection,Station,4.3.1,Outdoor,Task,10,,2028-10-25,2028-11-07,2029-10-19,2029-11-02,211,211,False,0.0,0.0,0.0,0.0,0.0,0.0,,240000.0
+ST-CONC,Concourse,Station,4.3.2,Indoor,Task,20,,2029-01-23,2029-02-19,2029-10-05,2029-11-02,167,167,False,0.0,0.0,0.0,0.0,0.0,0.0,,1500000.0
+ST-STAIR,Stairs,Station,4.4.1,Outdoor,Task,20,,2028-09-22,2028-10-23,2029-10-03,2029-11-02,221,221,False,0.0,0.0,0.0,0.0,0.0,0.0,,1000000.0
+ST-MEP1,"Mechanical and electrical, rough-in",Station,4.4.2,Indoor,Task,150,,2028-11-08,2029-06-26,2028-11-08,2029-06-26,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,3240000.0
+ST-FIN,Finishes,Station,4.3.4,Indoor,Task,120,,2028-12-21,2029-06-26,2029-04-30,2029-11-02,80,80,False,0.0,0.0,0.0,0.0,0.0,0.0,,1800000.0
+ST-MEP2,"Mechanical and electrical, final",Station,4.4.2,Indoor,Task,80,,2029-06-27,2029-11-02,2029-06-27,2029-11-02,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,2160000.0
+ST-VC,"Escalators and elevators, installation",Station,4.4.1,Indoor,Task,80,,2029-01-23,2029-05-16,2029-06-27,2029-11-02,107,107,False,0.0,0.0,0.0,0.0,0.0,0.0,,1110000.0
+ST-TC,Station testing and commissioning,Station,4.4.2,Indoor,Task,60,,2029-11-05,2030-02-11,2029-11-05,2030-02-11,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+M-ST,Station complete,Milestones,4,Indoor,Milestone,0,,2030-02-12,2030-02-12,2030-02-12,2030-02-12,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+R-A,"Roadway and sidewalks, segment A",Roads,5.1,Seasonal,Task,27,Paving subcontractor,2028-05-09,2028-06-19,2029-05-30,2029-07-10,161,57,False,0.0,0.0,0.0,0.0,0.0,0.0,,1460000.0
+R-B,"Roadway and sidewalks, segment B",Roads,5.1,Seasonal,Task,27,Paving subcontractor,2028-09-28,2028-11-09,2029-07-11,2029-09-04,104,13,False,0.0,0.0,0.0,0.0,0.0,0.0,,1460000.0
+R-C,"Roadway and sidewalks, segment C",Roads,5.1,Seasonal,Task,27,Paving subcontractor,2029-04-03,2029-05-11,2029-09-05,2029-10-15,91,0,False,0.0,0.0,0.0,0.0,0.0,0.0,,1460000.0
+R-LL,Street lighting and landscaping,Roads,5.2,Seasonal,Task,30,,2029-05-14,2029-06-28,2029-10-16,2029-11-30,91,91,False,0.0,0.0,0.0,0.0,0.0,0.0,,1380000.0
+M-HO,Guideway handover to the systems contractor (contract 30 Sep 2029),Milestones,0,Outdoor,Milestone,0,,2029-03-06,2029-03-06,2030-02-12,2030-02-12,199,199,False,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+M-SC,Substantial completion (contract 31 Mar 2030),Milestones,0,Outdoor,Milestone,0,,2030-02-12,2030-02-12,2030-02-12,2030-02-12,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+S-DEMOB,Demobilization,Site,6.1,Outdoor,Task,15,,2030-02-12,2030-03-06,2030-02-12,2030-03-06,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,375000.0
+M-END,Demobilization complete,Milestones,0,Outdoor,Milestone,0,,2030-03-07,2030-03-07,2030-03-07,2030-03-07,0,0,True,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
